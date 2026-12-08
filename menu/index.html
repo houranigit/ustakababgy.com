@@ -1,0 +1,1666 @@
+<!doctype html>
+<html lang="en" class="menu-document">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="description" content="Browse the Usta Kababgy menu with dish photos and prices for Round Rock and North Lamar in Austin." />
+  <title>Menu with Photos | Usta Kababgy Mediterranean Grill</title>
+  <link rel="stylesheet" href="../assets/css/site.css?v=2" />
+  <link rel="stylesheet" href="../assets/css/menu.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&amp;family=Manrope:wght@400;600;700;800&amp;display=swap" rel="stylesheet" />
+  <script src="../assets/js/menu.js" defer></script>
+</head>
+<body class="menu-page">
+  <a class="skip-link" href="#menu-dishes">Skip to menu items</a>
+
+  <svg width="0" height="0" aria-hidden="true" focusable="false" class="menu-icons" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="menu-icon-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></symbol>
+    <symbol id="menu-icon-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="menu-icon-pin" viewBox="0 0 24 24"><path d="M19 10c0 5-7 10-7 10S5 15 5 10a7 7 0 1 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="menu-icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="menu-icon-expand" viewBox="0 0 24 24"><path d="M9 5H5v4m10-4h4v4M5 15v4h4m10-4v4h-4"/></symbol>
+    <symbol id="menu-icon-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+  </svg>
+
+  <header class="menu-header" id="top">
+    <div class="menu-wrap menu-header__inner">
+      <a class="menu-brand" href="https://www.ustakababgy.com/" target="_top" aria-label="Usta Kababgy home">
+        <img src="../assets/images/usta-kababgy-wordmark.webp" width="960" height="171" alt="Usta Kababgy" />
+      </a>
+      <div class="menu-view-switch" role="group" aria-label="Menu view" hidden>
+        <button type="button" data-menu-view="gallery" aria-label="Gallery" title="Gallery" aria-pressed="true" aria-controls="menu-dishes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg>
+        </button>
+        <button type="button" data-menu-view="list" aria-label="List" title="List" aria-pressed="false" aria-controls="menu-dishes">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <h1 class="menu-sr-only">Menu</h1>
+    <div class="menu-wrap menu-tools">
+      <form class="menu-filters" aria-label="Find dishes" role="search" hidden>
+        <div class="menu-field menu-field--search">
+          <label class="menu-sr-only" for="menu-search">Search dishes</label>
+          <svg aria-hidden="true"><use href="#menu-icon-search"/></svg>
+          <input id="menu-search" type="search" placeholder="Search" autocomplete="off" enterkeyhint="search" />
+        </div>
+        <details class="menu-location-picker" id="menu-location">
+          <summary>
+            <span class="menu-sr-only">Location:</span>
+            <svg class="menu-location-picker__pin" aria-hidden="true"><use href="#menu-icon-pin"/></svg>
+            <span id="menu-location-value">All locations</span>
+            <svg class="menu-location-picker__chevron" aria-hidden="true"><use href="#menu-icon-chevron"/></svg>
+          </summary>
+          <ul class="menu-location-picker__options" aria-label="Filter by location">
+            <li><button type="button" data-menu-location="" aria-pressed="true">All locations <svg aria-hidden="true"><use href="#menu-icon-check"/></svg></button></li>
+            <li><button type="button" data-menu-location="round-rock" aria-pressed="false">Round Rock <svg aria-hidden="true"><use href="#menu-icon-check"/></svg></button></li>
+            <li><button type="button" data-menu-location="north-lamar" aria-pressed="false">North Lamar <svg aria-hidden="true"><use href="#menu-icon-check"/></svg></button></li>
+          </ul>
+        </details>
+      </form>
+
+      <p class="menu-empty" id="menu-results" role="status"></p>
+    </div>
+
+    <nav id="menu-categories" class="menu-categories" aria-label="Menu categories">
+      <details class="menu-wrap menu-category-picker" id="menu-category-picker">
+        <summary>
+          <span class="menu-category-picker__current" id="menu-category-current" aria-hidden="true">Appetizers</span>
+          <span class="menu-category-picker__action">Categories <svg aria-hidden="true"><use href="#menu-icon-chevron"/></svg></span>
+        </summary>
+        <ul id="menu-category-links">
+          <li><a href="#appetizers"><span>Appetizers</span></a></li>
+          <li><a href="#salads"><span>Salads</span></a></li>
+          <li><a href="#vegan-plates"><span>Vegan Plates</span></a></li>
+          <li><a href="#wraps"><span>Wraps</span></a></li>
+          <li><a href="#burgers-wings"><span>Burgers &amp; Wings</span></a></li>
+          <li><a href="#kids-meals"><span>Kids’ Meals</span></a></li>
+          <li><a href="#flatbreads-pitas"><span>Flatbreads &amp; Pitas</span></a></li>
+          <li><a href="#charcoal-grilled-plates"><span>Charcoal-Grilled Plates</span></a></li>
+          <li><a href="#specialties-tagines"><span>Usta Specialties &amp; Tagines</span><small>Round Rock</small></a></li>
+          <li><a href="#tacos-quesadillas"><span>Tacos &amp; Quesadillas</span><small>North Lamar</small></a></li>
+          <li><a href="#kebabs-by-the-pound"><span>Kebabs by the Pound</span></a></li>
+          <li><a href="#family-platters"><span>Sharing &amp; Family Platters</span></a></li>
+          <li><a href="#appetizer-trays"><span>Appetizer Trays</span></a></li>
+          <li><a href="#sides"><span>Sides &amp; More</span></a></li>
+          <li><a href="#soft-drinks"><span>Soft Drinks</span></a></li>
+          <li><a href="#tea-coffee-north-lamar"><span>Tea &amp; Coffee</span><small>North Lamar</small></a></li>
+          <li><a href="#refreshers-north-lamar"><span>Refreshers</span><small>North Lamar</small></a></li>
+          <li><a href="#middle-eastern-sweets"><span>Middle Eastern Sweets</span></a></li>
+          <li><a href="#cakes"><span>Cakes</span></a></li>
+          <li><a href="#crepes"><span>Crêpes</span><small>Round Rock</small></a></li>
+          <li><a href="#dessert-cups"><span>Dessert Cups</span><small>Round Rock</small></a></li>
+          <li><a href="#ice-cream"><span>Ice Cream</span><small>Round Rock</small></a></li>
+          <li><a href="#coffee-espresso"><span>Coffee &amp; Espresso</span><small>Round Rock</small></a></li>
+          <li><a href="#tea-tea-lattes"><span>Tea &amp; Tea Lattes</span><small>Round Rock</small></a></li>
+          <li><a href="#refreshers-round-rock"><span>Refreshers</span><small>Round Rock</small></a></li>
+        </ul>
+      </details>
+    </nav>
+
+    <div class="menu-wrap menu-content" id="menu-dishes" tabindex="-1">
+      <section class="menu-section" id="appetizers" aria-labelledby="appetizers-title">
+        <div class="menu-section__heading">
+          <h2 id="appetizers-title">Appetizers</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/lentil-soup.webp" aria-label="Enlarge photo of Lentil Soup">
+              <img src="../assets/images/menu/lentil-soup.webp" width="688" height="688" alt="Lentil Soup" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Lentil Soup</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">Red lentils slow-cooked with onions and warm Middle Eastern spices.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/hummus.webp" aria-label="Enlarge photo of Hummus">
+              <img src="../assets/images/menu/hummus.webp" width="704" height="469" alt="Hummus" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Hummus</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Smooth, creamy Palestinian-style hummus made with chickpeas and tahini.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/baba-ghanoush.webp" aria-label="Enlarge photo of Baba Ghanoush">
+              <img src="../assets/images/menu/baba-ghanoush.webp" width="688" height="688" alt="Baba Ghanoush" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Baba Ghanoush</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Smoky grilled eggplant dip with tahini, fresh herbs, and olive oil.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/falafel.webp" aria-label="Enlarge photo of Falafel">
+              <img src="../assets/images/menu/falafel.webp" width="704" height="469" alt="Falafel" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Falafel</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">Five crispy Palestinian-style falafel made with chickpeas, fresh herbs, and spices.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/dolma.webp" aria-label="Enlarge photo of Dolma">
+              <img src="../assets/images/menu/dolma.webp" width="688" height="688" alt="Dolma" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Dolma</h3>
+              <span class="menu-item__price">$11.99</span>
+            </div>
+            <p class="menu-item__description">Eight tender grape leaves stuffed with a savory vegetable filling.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Sambousak</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">Ten crispy Middle Eastern pastries. Veggie · Cheese · Beef · Chicken.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Jalapeño Hummus</h3>
+              <span class="menu-item__price">$14.99</span>
+            </div>
+            <p class="menu-item__description">Creamy Palestinian-style hummus with chickpeas, jalapeño, and tahini.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Hummus with Meat</h3>
+              <span class="menu-item__price">$19.99</span>
+            </div>
+            <p class="menu-item__description">Smooth Palestinian-style hummus topped with savory seasoned meat.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kibbeh</h3>
+              <span class="menu-item__price">$22.99</span>
+            </div>
+            <p class="menu-item__description">Four crispy fried kibbeh made with bulgur wheat and stuffed with seasoned meat and nuts.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="salads" aria-labelledby="salads-title">
+        <div class="menu-section__heading">
+          <h2 id="salads-title">Salads</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/house-salad.webp" aria-label="Enlarge photo of House Salad">
+              <img src="../assets/images/menu/house-salad.webp" width="688" height="688" alt="House Salad" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>House Salad</h3>
+              <span class="menu-item__price">$11.99</span>
+            </div>
+            <p class="menu-item__description">A fresh mix of crisp vegetables.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/greek-salad.webp" aria-label="Enlarge photo of Greek Salad">
+              <img src="../assets/images/menu/greek-salad.webp" width="688" height="688" alt="Greek Salad" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Greek Salad</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Tomatoes, cucumber, onions, olives, and feta.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/yogurt-cucumber.webp" aria-label="Enlarge photo of Yogurt Cucumber">
+              <img src="../assets/images/menu/yogurt-cucumber.webp" width="688" height="688" alt="Yogurt Cucumber" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Yogurt Cucumber</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Cool yogurt and cucumber with herbs.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/tabbouleh.webp" aria-label="Enlarge photo of Tabbouleh">
+              <img src="../assets/images/menu/tabbouleh.webp" width="688" height="688" alt="Tabbouleh" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Tabbouleh</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Parsley, bulgur, tomatoes, and onions.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/fattoush.webp" aria-label="Enlarge photo of Fattoush">
+              <img src="../assets/images/menu/fattoush.webp" width="688" height="688" alt="Fattoush" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Fattoush</h3>
+              <span class="menu-item__price">$11.99</span>
+            </div>
+            <p class="menu-item__description">Fresh vegetables and greens with crispy bread and tangy dressing.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/eggplant-salad.webp" aria-label="Enlarge photo of Eggplant Salad">
+              <img src="../assets/images/menu/eggplant-salad.webp" width="688" height="688" alt="Eggplant Salad" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Eggplant Salad</h3>
+              <span class="menu-item__price">$13.99</span>
+            </div>
+            <p class="menu-item__description">Eggplant and fresh vegetables with Middle Eastern seasoning.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="vegan-plates" aria-labelledby="vegan-plates-title">
+        <div class="menu-section__heading">
+          <h2 id="vegan-plates-title">Vegan Plates</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/falafel-plate.webp" aria-label="Enlarge photo of Falafel Plate">
+              <img src="../assets/images/menu/falafel-plate.webp" width="704" height="454" alt="Falafel Plate" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Falafel Plate</h3>
+              <span class="menu-item__price">$19.99</span>
+            </div>
+            <p class="menu-item__description">Crispy house-made falafel served with creamy hummus and baba ghanoush.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/veggie-plate.webp" aria-label="Enlarge photo of Veggie Plate">
+              <img src="../assets/images/menu/veggie-plate.webp" width="704" height="462" alt="Veggie Plate" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Veggie Plate</h3>
+              <span class="menu-item__price">$22.99</span>
+            </div>
+            <p class="menu-item__description">Vegan platter with 4 falafel, hummus, fried cauliflower, fresh salad, baba ghanoush, dolma, and warm house-made bread.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="wraps" aria-labelledby="wraps-title">
+        <div class="menu-section__heading">
+          <h2 id="wraps-title">Wraps</h2>
+        </div>
+        <p class="menu-section__note">Upgrade any wrap or burger sandwich to a combo with a drink and fries +$4.99.</p>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/chicken-tikka-wrap.webp" aria-label="Enlarge photo of Chicken Tikka Wrap">
+              <img src="../assets/images/menu/chicken-tikka-wrap.webp" width="704" height="573" alt="Chicken Tikka Wrap" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Chicken Tikka Wrap</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Marinated chicken tikka grilled over charcoal, wrapped with tangy pickles and garlic sauce.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Beef Kebab Wrap</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground beef kebab with creamy hummus, grilled tomatoes, and onions.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kofta Kebab Wrap</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground lamb and beef kofta with creamy hummus, grilled tomatoes, and onions.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Spicy Kofta Wrap</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground lamb and beef kofta with our signature spicy seasoning, hummus, grilled tomatoes, and onions.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Pistachio Kebab Wrap</h3>
+              <span class="menu-item__price">$13.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground lamb and beef kofta with pistachios, creamy hummus, grilled tomatoes, and onions.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Lamb Tikka Wrap</h3>
+              <span class="menu-item__price">$13.99</span>
+            </div>
+            <p class="menu-item__description">Marinated lamb tikka grilled over charcoal, wrapped with hummus, grilled tomatoes, and onions.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Tenderloin Wrap</h3>
+              <span class="menu-item__price">$13.99</span>
+            </div>
+            <p class="menu-item__description">Marinated beef tenderloin grilled over charcoal, wrapped with hummus, grilled tomatoes, and onions.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chicken Kebab Wrap</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground chicken kebab with tangy pickles and savory garlic sauce.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Shawarma Wrap</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">Grilled chicken shawarma with pickles and savory garlic sauce.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Falafel Wrap</h3>
+              <span class="menu-item__price">$10.99</span>
+            </div>
+            <p class="menu-item__description">Crispy falafel with creamy hummus, fresh tomatoes, cucumber, and tangy pickles.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="burgers-wings" aria-labelledby="burgers-wings-title">
+        <div class="menu-section__heading">
+          <h2 id="burgers-wings-title">Burgers &amp; Wings</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/cheeseburger.webp" aria-label="Enlarge photo of Cheeseburger">
+              <img src="../assets/images/menu/cheeseburger.webp" width="704" height="469" alt="Cheeseburger" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Cheeseburger</h3>
+              <span class="menu-item__price">Single patty $11.99 · Double patty $15.99</span>
+            </div>
+            <p class="menu-item__description">Beef burger with cheese, lettuce, tomatoes, pickles, onions, and mayo.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/usta-burger.webp" aria-label="Enlarge photo of Usta Burger">
+              <img src="../assets/images/menu/usta-burger.webp" width="704" height="704" alt="Usta Burger" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Usta Burger</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">Beef burger with cheese, lettuce, tomatoes, pickles, onions, and mayo, all wrapped in dough before baking.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/chicken-burger.webp" aria-label="Enlarge photo of Chicken Burger">
+              <img src="../assets/images/menu/chicken-burger.webp" width="469" height="704" alt="Chicken Burger" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Chicken Burger</h3>
+              <span class="menu-item__price">$9.99</span>
+            </div>
+            <p class="menu-item__description">Crispy chicken with lettuce, pickles, and house sauce.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/whole-wings.webp" aria-label="Enlarge photo of Whole Wings">
+              <img src="../assets/images/menu/whole-wings.webp" width="704" height="384" alt="Whole Wings" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Whole Wings</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">Fifteen whole chicken wings served with fries. Sauces: Buffalo, BBQ, and Lemon Pepper.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="kids-meals" aria-labelledby="kids-meals-title">
+        <div class="menu-section__heading">
+          <h2 id="kids-meals-title">Kids’ Meals</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/mini-burger-combo.webp" aria-label="Enlarge photo of Mini Burger Combo">
+              <img src="../assets/images/menu/mini-burger-combo.webp" width="704" height="704" alt="Mini Burger Combo" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Mini Burger Combo</h3>
+              <span class="menu-item__price">$9.99</span>
+            </div>
+            <p class="menu-item__description">Mini cheeseburger with lettuce, tomatoes, onions, and mayo, served with fries and juice.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/chicken-nuggets.webp" aria-label="Enlarge photo of Chicken Nuggets">
+              <img src="../assets/images/menu/chicken-nuggets.webp" width="704" height="704" alt="Chicken Nuggets" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Chicken Nuggets</h3>
+              <span class="menu-item__price">$9.99</span>
+            </div>
+            <p class="menu-item__description">Crispy chicken nuggets served with seasoned fries.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="flatbreads-pitas" aria-labelledby="flatbreads-pitas-title">
+        <div class="menu-section__heading">
+          <h2 id="flatbreads-pitas-title">Flatbreads &amp; Pitas</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/zaatar-flatbread.webp" aria-label="Enlarge photo of Zaatar Flatbread">
+              <img src="../assets/images/menu/zaatar-flatbread.webp" width="704" height="469" alt="Zaatar Flatbread" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Zaatar Flatbread</h3>
+              <span class="menu-item__price">$14.99</span>
+            </div>
+            <p class="menu-item__description">Freshly baked flatbread topped with a fragrant blend of thyme and olive oil. Simple ingredients come together in an aromatic flatbread with rich, savory flavor.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/feta-cheese-flatbread.webp" aria-label="Enlarge photo of Feta Cheese Flatbread">
+              <img src="../assets/images/menu/feta-cheese-flatbread.webp" width="704" height="469" alt="Feta Cheese Flatbread" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Feta Cheese Flatbread</h3>
+              <span class="menu-item__price">$16.99</span>
+            </div>
+            <p class="menu-item__description">Fresh flatbread topped with tangy feta and creamy mozzarella, baked together for a rich, savory finish. A satisfying combination of two classic cheeses.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/zaatar-cheese-flatbread.webp" aria-label="Enlarge photo of Zaatar &amp; Cheese Flatbread">
+              <img src="../assets/images/menu/zaatar-cheese-flatbread.webp" width="688" height="688" alt="Zaatar &amp; Cheese Flatbread" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Zaatar &amp; Cheese Flatbread</h3>
+              <span class="menu-item__price">$16.99</span>
+            </div>
+            <p class="menu-item__description">Fresh flatbread baked with a fragrant thyme and olive oil blend on one half and creamy feta cheese on the other. Two distinct savory flavors to enjoy on one flatbread.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/zaatar-akkawi-cheese-flatbread.webp" aria-label="Enlarge photo of Zaatar &amp; Akkawi Cheese Flatbread">
+              <img src="../assets/images/menu/zaatar-akkawi-cheese-flatbread.webp" width="688" height="688" alt="Zaatar &amp; Akkawi Cheese Flatbread" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Zaatar &amp; Akkawi Cheese Flatbread</h3>
+              <span class="menu-item__price">$16.99</span>
+            </div>
+            <p class="menu-item__description">Akkawi cheese and aromatic zaatar baked together on fresh flatbread, combining rich cheese flavor with fragrant seasoning for a savory Mediterranean bite.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/lahmbiajin-flatbread.webp" aria-label="Enlarge photo of Lahmbiajin (Meat Flatbread)">
+              <img src="../assets/images/menu/lahmbiajin-flatbread.webp" width="704" height="469" alt="Lahmbiajin (Meat Flatbread)" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Lahmbiajin (Meat Flatbread)</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">Thin flatbread rolled by hand, topped with seasoned halal ground beef and finely chopped vegetables, then baked for a rich, savory combination of flavors. Add Cheese +$1.99 · Add Eggs +$1.99.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/mozzarella-cheese-pita.webp" aria-label="Enlarge photo of Mozzarella Cheese Pita">
+              <img src="../assets/images/menu/mozzarella-cheese-pita.webp" width="704" height="469" alt="Mozzarella Cheese Pita" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Mozzarella Cheese Pita</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">Creamy mozzarella cheese baked until golden on soft, fresh dough. A savory pita that brings together rich cheese flavor and a tender bread base.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/sausage-pita.webp" aria-label="Enlarge photo of Sausage Pita">
+              <img src="../assets/images/menu/sausage-pita.webp" width="704" height="469" alt="Sausage Pita" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Sausage Pita</h3>
+              <span class="menu-item__price">$16.99</span>
+            </div>
+            <p class="menu-item__description">Savory halal sausage paired with creamy mozzarella and baked together on soft, fresh dough. A hearty combination of sausage and cheese with rich flavor in every bite.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/lahmbiajin-pita.webp" aria-label="Enlarge photo of Lahmbiajin Pita">
+              <img src="../assets/images/menu/lahmbiajin-pita.webp" width="704" height="469" alt="Lahmbiajin Pita" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Lahmbiajin Pita</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">Halal ground beef blended with fresh vegetables and aromatic spices, spread over soft, fresh dough and baked for a richly seasoned meat pita full of savory flavor. Add Cheese +$1.99 · Add Eggs +$1.99.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Super Tasty Cheese Flatbread</h3>
+              <span class="menu-item__price">$16.99</span>
+            </div>
+            <p class="menu-item__description">Fresh flatbread topped with our special blend of Mediterranean cheeses and baked until golden, bringing together a variety of rich, savory cheese flavors.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chicken Pizza</h3>
+              <span class="menu-item__price">$17.99</span>
+            </div>
+            <p class="menu-item__description">Tender chicken, black olives, fresh onions, and peppers baked on a crisp crust. A savory pizza with a colorful mix of toppings and a satisfying crunch.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Super Tasty Pita</h3>
+              <span class="menu-item__price">$16.99</span>
+            </div>
+            <p class="menu-item__description">Our special blend of Mediterranean cheeses baked on soft, fresh dough, bringing together rich, savory flavors in a satisfying pita made for cheese lovers.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="charcoal-grilled-plates" aria-labelledby="charcoal-grilled-plates-title">
+        <div class="menu-section__heading">
+          <h2 id="charcoal-grilled-plates-title">Charcoal-Grilled Plates</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/lamb-chops.webp" aria-label="Enlarge photo of Lamb Chops">
+              <img src="../assets/images/menu/lamb-chops.webp" width="704" height="704" alt="Lamb Chops" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Lamb Chops</h3>
+              <span class="menu-item__price">$32.99</span>
+            </div>
+            <p class="menu-item__description">Five tender halal lamb chops grilled over charcoal, fresh salad, grilled onions and tomatoes.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/beef-kebab.webp" aria-label="Enlarge photo of Beef Kebab">
+              <img src="../assets/images/menu/beef-kebab.webp" width="704" height="422" alt="Beef Kebab" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Beef Kebab</h3>
+              <span class="menu-item__price">1 skewer $19.99 · 2 skewers $24.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground beef kebab with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/chicken-kebab.webp" aria-label="Enlarge photo of Chicken Kebab">
+              <img src="../assets/images/menu/chicken-kebab.webp" width="704" height="422" alt="Chicken Kebab" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Chicken Kebab</h3>
+              <span class="menu-item__price">1 skewer $19.99 · 2 skewers $24.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground chicken kebab with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/chicken-tikka.webp" aria-label="Enlarge photo of Chicken Tikka (Shish Tawook)">
+              <img src="../assets/images/menu/chicken-tikka.webp" width="704" height="422" alt="Chicken Tikka (Shish Tawook)" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Chicken Tikka (Shish Tawook)</h3>
+              <span class="menu-item__price">1 skewer $19.99 · 2 skewers $24.99</span>
+            </div>
+            <p class="menu-item__description">Marinated chicken pieces (Shish Tawook) grilled over charcoal, with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/lamb-tikka.webp" aria-label="Enlarge photo of Lamb Tikka">
+              <img src="../assets/images/menu/lamb-tikka.webp" width="704" height="704" alt="Lamb Tikka" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Lamb Tikka</h3>
+              <span class="menu-item__price">1 skewer $21.99 · 2 skewers $27.99</span>
+            </div>
+            <p class="menu-item__description">Tender marinated lamb pieces grilled over charcoal, with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/beef-tenderloin-tikka.webp" aria-label="Enlarge photo of Beef Tenderloin Tikka">
+              <img src="../assets/images/menu/beef-tenderloin-tikka.webp" width="704" height="704" alt="Beef Tenderloin Tikka" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Beef Tenderloin Tikka</h3>
+              <span class="menu-item__price">1 skewer $21.99 · 2 skewers $27.99</span>
+            </div>
+            <p class="menu-item__description">Marinated beef tenderloin pieces grilled over charcoal, with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/mixed-grill.webp" aria-label="Enlarge photo of Mixed Grill">
+              <img src="../assets/images/menu/mixed-grill.webp" width="704" height="422" alt="Mixed Grill" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Mixed Grill</h3>
+              <span class="menu-item__price">$25.99</span>
+            </div>
+            <p class="menu-item__description">Two charcoal-grilled skewers of your choice with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread. Included skewers: Chicken Tikka, Chicken Kebab, Beef Kebab, Kofta Kebab, or Spicy Kofta. Premium skewers: Pistachio Kebab, Lamb Tikka, or Tenderloin Tikka +$0.99 per skewer.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kofta Kebab</h3>
+              <span class="menu-item__price">1 skewer $19.99 · 2 skewers $24.99</span>
+            </div>
+            <p class="menu-item__description">Seasoned ground lamb and beef kofta grilled over charcoal, with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Spicy Kofta Kebab</h3>
+              <span class="menu-item__price">1 skewer $19.99 · 2 skewers $24.99</span>
+            </div>
+            <p class="menu-item__description">Ground lamb and beef kofta with signature spicy seasoning, grilled over charcoal and served with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Pistachio Kebab</h3>
+              <span class="menu-item__price">1 skewer $21.99 · 2 skewers $27.99</span>
+            </div>
+            <p class="menu-item__description">Charcoal-grilled ground lamb and beef kofta with pistachios, served with rice, hummus, fresh salad, grilled onions and tomatoes, and house-made bread.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="specialties-tagines" aria-labelledby="specialties-tagines-title" data-location="round-rock">
+        <div class="menu-section__heading">
+          <h2 id="specialties-tagines-title">Usta Specialties &amp; Tagines</h2>
+          <p class="menu-section__location">Round Rock</p>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/makboba-plate.webp" aria-label="Enlarge photo of Makboba Plate">
+              <img src="../assets/images/menu/makboba-plate.webp" width="704" height="704" alt="Makboba Plate" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Makboba Plate</h3>
+              <span class="menu-item__price">$29.99</span>
+            </div>
+            <p class="menu-item__description">Two kebab skewers of your choice baked inside a golden dough crust, served with aromatic basmati rice and grilled onions and tomato. Included skewers: Chicken Tikka, Chicken Kebab, Beef Kebab, Kofta Kebab, or Spicy Kofta. Premium skewers: Pistachio Kebab, Lamb Tikka, or Tenderloin Tikka +$0.99 per skewer. Repeats welcome.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/chicken-tikka-tagine.webp" aria-label="Enlarge photo of Chicken Tikka Tagine">
+              <img src="../assets/images/menu/chicken-tikka-tagine.webp" width="704" height="461" alt="Chicken Tikka Tagine" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Chicken Tikka Tagine</h3>
+              <span class="menu-item__price">$32.99</span>
+            </div>
+            <p class="menu-item__description">Tender halal chicken pieces slow-cooked with apricots, prunes, and aromatic Moroccan spices, served in a traditional clay tagine with fresh house-made bread and your choice of salad or rice.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/royal-beef-tagine.webp" aria-label="Enlarge photo of Royal Beef Tagine">
+              <img src="../assets/images/menu/royal-beef-tagine.webp" width="704" height="461" alt="Royal Beef Tagine" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Royal Beef Tagine</h3>
+              <span class="menu-item__price">$32.99</span>
+            </div>
+            <p class="menu-item__description">Tender halal beef slow-braised with caramelized onions, prunes, and aromatic Moroccan spices, served in a traditional clay tagine with warm house-made bread and your choice of salad or rice.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/royal-lamb-tagine.webp" aria-label="Enlarge photo of Royal Lamb Tagine">
+              <img src="../assets/images/menu/royal-lamb-tagine.webp" width="464" height="704" alt="Royal Lamb Tagine" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Royal Lamb Tagine</h3>
+              <span class="menu-item__price">$32.99</span>
+            </div>
+            <p class="menu-item__description">Succulent halal lamb pieces slow-cooked with apricots, prunes, and aromatic Moroccan spices, served in a traditional clay tagine with warm house-made bread and your choice of salad or rice.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/whole-chicken-tagine.webp" aria-label="Enlarge photo of Whole Chicken Tagine">
+              <img src="../assets/images/menu/whole-chicken-tagine.webp" width="473" height="704" alt="Whole Chicken Tagine" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Whole Chicken Tagine</h3>
+              <span class="menu-item__price">$32.99</span>
+            </div>
+            <p class="menu-item__description">A whole halal chicken, marinated and slow-cooked with apricots, prunes, and aromatic Moroccan spices, served in a traditional clay tagine with warm house-made bread and your choice of salad or rice.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Shawarma Pastitsio</h3>
+              <span class="menu-item__price">$29.99</span>
+            </div>
+            <p class="menu-item__description">Savory halal chicken shawarma layered with crispy fries, olives, special sauce, and melted mozzarella, baked to a golden finish.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kofta Tagine — Tomato Sauce</h3>
+              <span class="menu-item__price">$29.99</span>
+            </div>
+            <p class="menu-item__description">Halal ground beef kofta grilled over charcoal, then baked with potatoes in rich tomato sauce. Served with warm house-made bread for dipping.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kofta Tagine — Tahini Sauce</h3>
+              <span class="menu-item__price">$29.99</span>
+            </div>
+            <p class="menu-item__description">Halal ground beef kofta grilled over charcoal, then baked with potatoes in creamy tahini sauce. Served with warm house-made bread for dipping.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="tacos-quesadillas" aria-labelledby="tacos-quesadillas-title" data-location="north-lamar">
+        <div class="menu-section__heading">
+          <h2 id="tacos-quesadillas-title">Tacos &amp; Quesadillas</h2>
+          <p class="menu-section__location">North Lamar</p>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Beef Fajita Taco / Taco de Fajita de Res</h3>
+              <span class="menu-item__price">$4.99</span>
+            </div>
+            <p class="menu-item__description">Grilled beef fajita on a fresh, handmade corn or flour tortilla.</p>
+            <p class="menu-item__description" lang="es">Fajita de res a la parrilla en tortilla de maíz o harina, hecha a mano y recién preparada.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Steak Taco / Taco de Bistec</h3>
+              <span class="menu-item__price">$4.99</span>
+            </div>
+            <p class="menu-item__description">Grilled steak on a handmade corn or flour tortilla.</p>
+            <p class="menu-item__description" lang="es">Bistec a la parrilla en tortilla de maíz o harina hecha a mano.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chicken Fajita Taco / Taco de Fajita de Pollo</h3>
+              <span class="menu-item__price">$4.99</span>
+            </div>
+            <p class="menu-item__description">Grilled chicken fajita on a fresh, handmade corn or flour tortilla.</p>
+            <p class="menu-item__description" lang="es">Fajita de pollo a la parrilla en tortilla de maíz o harina, hecha a mano y recién preparada.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Quesadilla</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">Large flour tortilla with cheese and grilled beef or chicken, served with lettuce and tomato.</p>
+            <p class="menu-item__description" lang="es">Tortilla grande de harina con queso y res o pollo a la parrilla, acompañada de lechuga y tomate.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="kebabs-by-the-pound" aria-labelledby="kebabs-by-the-pound-title">
+        <div class="menu-section__heading">
+          <h2 id="kebabs-by-the-pound-title">Kebabs by the Pound</h2>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Beef Kebab</h3>
+              <span class="menu-item__price">$27.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of ground beef kebab, served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kofta Kebab</h3>
+              <span class="menu-item__price">$27.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of seasoned ground lamb and beef kofta, served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Spicy Kofta Kebab</h3>
+              <span class="menu-item__price">$27.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of ground lamb and beef kofta with our signature spicy seasoning, served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Pistachio Kebab</h3>
+              <span class="menu-item__price">$29.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of ground lamb and beef kofta with pistachios, served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chicken Kebab</h3>
+              <span class="menu-item__price">$27.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of ground chicken kebab, served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chicken Tikka</h3>
+              <span class="menu-item__price">$27.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of marinated chicken tikka (Shish Tawook), served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Lamb Tikka</h3>
+              <span class="menu-item__price">$29.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of tender marinated lamb, served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Beef Tenderloin Tikka</h3>
+              <span class="menu-item__price">$29.99</span>
+            </div>
+            <p class="menu-item__description">Three halal charcoal-grilled skewers of marinated beef tenderloin, served with grilled onions and tomato, plus warm house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Mixed Kebab</h3>
+              <span class="menu-item__price">$27.99</span>
+            </div>
+            <p class="menu-item__description">Build your own one-pound order with any three charcoal-grilled skewers, served with bread, grilled onions, and tomatoes. Skewer choices may be repeated. Included skewers: Chicken Tikka, Chicken Kebab, Beef Kebab, Kofta Kebab, or Spicy Kofta. Premium skewers: Pistachio Kebab, Lamb Tikka, or Tenderloin Tikka +$0.99 per skewer.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="family-platters" aria-labelledby="family-platters-title">
+        <div class="menu-section__heading">
+          <h2 id="family-platters-title">Sharing &amp; Family Platters</h2>
+        </div>
+        <p class="menu-section__note">Included skewers: Chicken Tikka, Chicken Kebab, Beef Kebab, Kofta Kebab, or Spicy Kofta. Premium skewers: Pistachio Kebab, Lamb Tikka, or Tenderloin Tikka +$0.99 per skewer. Appetizer options: Rice, Hummus, Jalapeño Hummus, Falafel, Baba Ghanoush, Tabbouleh, House Salad, Greek Salad, Yogurt Cucumber Salad, Fattoush, Dolma, Eggplant Salad, French Fries, or Lentil Soup. Skewer and appetizer choices may be repeated.</p>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/sharing-kebab-platter.webp" aria-label="Enlarge photo of Sharing Kebab Platter">
+              <img src="../assets/images/menu/sharing-kebab-platter.webp" width="704" height="422" alt="Sharing Kebab Platter" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Sharing Kebab Platter</h3>
+              <span class="menu-item__price">$78.99</span>
+            </div>
+            <p class="menu-item__description">A hearty spread featuring your choice of 7 charcoal-grilled kebab skewers and 2 appetizers, served with 3 pieces of house-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/family-kebab-platter.webp" aria-label="Enlarge photo of Family Kebab Platter">
+              <img src="../assets/images/menu/family-kebab-platter.webp" width="704" height="422" alt="Family Kebab Platter" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Family Kebab Platter</h3>
+              <span class="menu-item__price">$157.99</span>
+            </div>
+            <p class="menu-item__description">A generous family feast featuring your choice of 14 halal charcoal-grilled kebab skewers and 4 appetizers, served with basmati rice and 4 warm house-made breads.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Feast Kebab Platter</h3>
+              <span class="menu-item__price">$209.99</span>
+            </div>
+            <p class="menu-item__description">Your choice of 15 halal charcoal-grilled kebab skewers (5 lb) and 6 appetizers, served with 8 kibbeh, 2 sides of basmati rice, and 6 warm house-made breads.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="appetizer-trays" aria-labelledby="appetizer-trays-title">
+        <div class="menu-section__heading">
+          <h2 id="appetizer-trays-title">Appetizer Trays</h2>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Hummus Tray</h3>
+              <span class="menu-item__price">$89.99</span>
+            </div>
+            <p class="menu-item__description">Creamy Palestinian-style chickpea and tahini dip.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>House Salad Tray</h3>
+              <span class="menu-item__price">$79.99</span>
+            </div>
+            <p class="menu-item__description">A crisp mix of fresh vegetables.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Eggplant Salad Tray</h3>
+              <span class="menu-item__price">$89.99</span>
+            </div>
+            <p class="menu-item__description">Tender eggplant and fresh vegetables with savory Middle Eastern seasoning.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Baba Ghanoush Tray</h3>
+              <span class="menu-item__price">$89.99</span>
+            </div>
+            <p class="menu-item__description">Smoky grilled eggplant with tahini, fresh herbs, and olive oil.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Greek Salad Tray</h3>
+              <span class="menu-item__price">$89.99</span>
+            </div>
+            <p class="menu-item__description">Fresh tomatoes, cucumbers, onions, olives, and feta cheese.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Fattoush Tray</h3>
+              <span class="menu-item__price">$89.99</span>
+            </div>
+            <p class="menu-item__description">Mixed greens, fresh vegetables, and crispy fried bread with tangy dressing.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Tabbouleh Tray</h3>
+              <span class="menu-item__price">$89.99</span>
+            </div>
+            <p class="menu-item__description">Fresh parsley, bulgur wheat, tomatoes, onions, and Middle Eastern spices.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Rice Tray</h3>
+              <span class="menu-item__price">$59.99</span>
+            </div>
+            <p class="menu-item__description">Rice to share alongside kebabs and your favorite main dishes.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Yogurt Salad Tray</h3>
+              <span class="menu-item__price">$89.99</span>
+            </div>
+            <p class="menu-item__description">Creamy yogurt with fresh cucumber and herbs.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="sides" aria-labelledby="sides-title">
+        <div class="menu-section__heading">
+          <h2 id="sides-title">Sides &amp; More</h2>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Rice Plate</h3>
+              <span class="menu-item__price">$5.99</span>
+            </div>
+            <p class="menu-item__description">Aromatic basmati rice, cooked until light and fluffy.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>French Fries</h3>
+              <span class="menu-item__price">Small $2.99 · Regular $5.49</span>
+            </div>
+            <p class="menu-item__description">French fries in a small or regular portion.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Bread</h3>
+              <span class="menu-item__price">$1.99</span>
+            </div>
+            <p class="menu-item__description">House-made bread.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Sauce</h3>
+              <span class="menu-item__price">$2.99</span>
+            </div>
+            <p class="menu-item__description">An eight-ounce portion of sauce. Garlic · Tahini · Jalapeno.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Charcoal-Grilled Skewer</h3>
+              <span class="menu-item__price">$8.99</span>
+            </div>
+            <p class="menu-item__description">Chicken Tikka · Chicken Kebab · Beef Kebab · Kofta Kebab · Spicy Kofta.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Premium Charcoal-Grilled Skewer</h3>
+              <span class="menu-item__price">$9.99</span>
+            </div>
+            <p class="menu-item__description">Pistachio Kebab · Lamb Tikka · Tenderloin Tikka.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="soft-drinks" aria-labelledby="soft-drinks-title">
+        <div class="menu-section__heading">
+          <h2 id="soft-drinks-title">Soft Drinks</h2>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Soda Can</h3>
+              <span class="menu-item__price">$2.49</span>
+            </div>
+            <p class="menu-item__description">Coke · Diet Coke · Coke Zero · Sunkist Orange · Sprite · Dr Pepper</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Mexican Coke</h3>
+              <span class="menu-item__price">$4.49</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Jarritos</h3>
+              <span class="menu-item__price">$3.49</span>
+            </div>
+            <p class="menu-item__description">Lime · Pineapple · Mandarin · Guava</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Vimto Drink</h3>
+              <span class="menu-item__price">$3.49</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Iced Tea</h3>
+              <span class="menu-item__price">$3.99</span>
+            </div>
+            <p class="menu-item__description">Sweetened · Unsweetened</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Yogurt Drink (Ayran)</h3>
+              <span class="menu-item__price">$4.49</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Water Bottle</h3>
+              <span class="menu-item__price">$1.99</span>
+            </div>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Carbonated Water</h3>
+              <span class="menu-item__price">$4.49</span>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="tea-coffee-north-lamar" aria-labelledby="tea-coffee-north-lamar-title" data-location="north-lamar">
+        <div class="menu-section__heading">
+          <h2 id="tea-coffee-north-lamar-title">Tea &amp; Coffee</h2>
+          <p class="menu-section__location">North Lamar</p>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Iraqi Tea Pot</h3>
+              <span class="menu-item__price">Small $8.99 · Large $14.99</span>
+            </div>
+            <p class="menu-item__description">Iraqi-style black tea with cardamom.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Moroccan Tea Pot</h3>
+              <span class="menu-item__price">Small $8.99 · Large $14.99</span>
+            </div>
+            <p class="menu-item__description">Moroccan-style green tea with mint.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Turkish Coffee</h3>
+              <span class="menu-item__price">$4.49</span>
+            </div>
+            <p class="menu-item__description">Rich, aromatic Turkish-style coffee, traditionally brewed for a bold, distinctive flavor.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="refreshers-north-lamar" aria-labelledby="refreshers-north-lamar-title" data-location="north-lamar">
+        <div class="menu-section__heading">
+          <h2 id="refreshers-north-lamar-title">Refreshers</h2>
+          <p class="menu-section__location">North Lamar</p>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/smoothie.webp" aria-label="Enlarge photo of Lemon mint smoothie">
+              <img src="../assets/images/menu/smoothie.webp" width="469" height="704" alt="Lemon mint smoothie" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Smoothie</h3>
+              <span class="menu-item__price">$8.99</span>
+            </div>
+            <p class="menu-item__description">A thick, blended fruit drink. 16 oz. Berry · Lemon Mint · Strawberry · Banana · Lemonade · Mango · Avocado (+$1.99)</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Usta Special Smoothie</h3>
+              <span class="menu-item__price">$9.99</span>
+            </div>
+            <p class="menu-item__description">Our special mix of fresh fruit, blended until smooth for a bright, refreshing 16 oz smoothie.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Milkshake</h3>
+              <span class="menu-item__price">$8.99</span>
+            </div>
+            <p class="menu-item__description">A thick, creamy shake. 16 oz. Vanilla · Chocolate · Cheesecake · Strawberry · Pistachio · Ferrero · Coffee · Oreo</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Virgin Mojito</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">A refreshing, non-alcoholic mint-and-lime drink. 16 oz. Watermelon · Pomegranate · Strawberry · Berry · Lime · Peach · Piña Colada · Virgin Margarita · Mango · Pineapple</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kids Juice</h3>
+              <span class="menu-item__price">$2.49</span>
+            </div>
+            <p class="menu-item__description">A refreshing juice for kids.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="middle-eastern-sweets" aria-labelledby="middle-eastern-sweets-title">
+        <div class="menu-section__heading">
+          <h2 id="middle-eastern-sweets-title">Middle Eastern Sweets</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/baklava.webp" aria-label="Enlarge photo of Baklava">
+              <img src="../assets/images/menu/baklava.webp" width="704" height="469" alt="Baklava" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Baklava</h3>
+              <span class="menu-item__price">$3.99</span>
+            </div>
+            <p class="menu-item__description">Crisp pastry layers with a sweet nut filling.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Basbousa</h3>
+              <span class="menu-item__price">$3.99</span>
+            </div>
+            <p class="menu-item__description">A tender semolina cake soaked in sweet syrup.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="cakes" aria-labelledby="cakes-title">
+        <div class="menu-section__heading">
+          <h2 id="cakes-title">Cakes</h2>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/blueberry-cheesecake.webp" aria-label="Enlarge photo of Blueberry Cheesecake">
+              <img src="../assets/images/menu/blueberry-cheesecake.webp" width="704" height="704" alt="Blueberry Cheesecake" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Blueberry Cheesecake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">A creamy cheesecake on a buttery biscuit base, topped with vibrant blueberry compote for a sweet, tangy finish.</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Tiramisu Cake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">Soft cake layered with smooth cream and rich coffee flavor, finished with a light dusting of cocoa.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Lotus Cheesecake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">A baked cheesecake on a buttery biscuit base, coated in rich Lotus spread and finished with fresh whipped cream.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Lotus Cake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">Vanilla sponge layered with smooth cream cheese frosting, crowned with Lotus biscuit crumbs for a sweet finish.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chocolate Cake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">Rich dark chocolate layered with delicate whipped cream, enrobed in silky ganache for a decadent, melt-in-your-mouth finish.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Red Velvet Cake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">Moist red velvet sponge layered and frosted with smooth cream cheese icing for a timeless classic in every slice.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Ferrero Chocolate Dome</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">A silky chocolate mousse encased in a crisp chocolate shell, crowned with a Ferrero Rocher.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Victoria Cake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">White and chocolate mousse layered on airy chocolate sponge, finished with a dusting of cocoa powder.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Double Chocolate Mousse Slice</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">Moist chocolate sponge layered with airy dark chocolate mousse, enrobed in a glossy chocolate finish and topped with a touch of cream.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Banana Cake</h3>
+              <span class="menu-item__price">$3.99</span>
+            </div>
+            <p class="menu-item__description">A soft cake with banana flavor.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Strawberry Cake</h3>
+              <span class="menu-item__price">$3.99</span>
+            </div>
+            <p class="menu-item__description">A soft cake with strawberry flavor.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Mango Cake</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">A soft cake with mango flavor.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="crepes" aria-labelledby="crepes-title" data-location="round-rock">
+        <div class="menu-section__heading">
+          <h2 id="crepes-title">Crêpes</h2>
+          <p class="menu-section__location">Round Rock</p>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>KitKat Crêpe</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">A sweet crêpe topped with KitKat chocolate pieces.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Kinder Crêpe</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">A sweet crêpe topped with creamy Kinder chocolate pieces.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Oreo Crêpe</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">A sweet crêpe topped with Oreo cookie pieces.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Nutella Crêpe</h3>
+              <span class="menu-item__price">$11.99</span>
+            </div>
+            <p class="menu-item__description">A simple, sweet crêpe with rich Nutella.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Lotus Crêpe</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">A sweet crêpe with Lotus spread and biscuit crumbs.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Classic Nutella Crêpe</h3>
+              <span class="menu-item__price">$13.99</span>
+            </div>
+            <p class="menu-item__description">Nutella, strawberries, bananas, whipped cream, and powdered sugar.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Berry Bliss Crêpe</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">White chocolate, raspberry, strawberries, and powdered sugar.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Nutty Wrap Crêpe</h3>
+              <span class="menu-item__price">$14.99</span>
+            </div>
+            <p class="menu-item__description">Our signature sweet crêpe with a rich, nutty flavor.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chocolate Heaven Crêpe</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">A rich dessert crêpe combining Nutella, mousseline cream, and dark chocolate with strawberries and banana.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Dubai Chocolate Crêpe</h3>
+              <span class="menu-item__price">$15.99</span>
+            </div>
+            <p class="menu-item__description">A sweet crêpe combining dark and white chocolate, Nutella, and strawberry for a rich Dubai chocolate flavor.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>S’mores Crêpe</h3>
+              <span class="menu-item__price">$12.99</span>
+            </div>
+            <p class="menu-item__description">A sweet crêpe combining Nutella and marshmallow with whipped cream and cracker crumbs.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Cinnamon Delight Crêpe</h3>
+              <span class="menu-item__price">$9.99</span>
+            </div>
+            <p class="menu-item__description">A sweet crêpe pairing cinnamon and raw sugar with whipped butter.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="dessert-cups" aria-labelledby="dessert-cups-title" data-location="round-rock">
+        <div class="menu-section__heading">
+          <h2 id="dessert-cups-title">Dessert Cups</h2>
+          <p class="menu-section__location">Round Rock</p>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Dubai Chocolate Cup</h3>
+              <span class="menu-item__price">$14.99</span>
+            </div>
+            <p class="menu-item__description">A spoonable dessert inspired by Dubai chocolate.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Lotus Biscoff Cup</h3>
+              <span class="menu-item__price">$14.99</span>
+            </div>
+            <p class="menu-item__description">A dessert cup with caramelized Biscoff flavor.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="ice-cream" aria-labelledby="ice-cream-title" data-location="round-rock">
+        <div class="menu-section__heading">
+          <h2 id="ice-cream-title">Ice Cream</h2>
+          <p class="menu-section__location">Round Rock</p>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Ice Cream</h3>
+              <span class="menu-item__price">1 scoop $3.99 · 2 scoops $5.99 · 3 scoops $6.99</span>
+            </div>
+            <p class="menu-item__description">Creamy ice cream in your choice of available flavors. Vanilla · Chocolate · Strawberry · Pistachio · Oreo · Ferrero · Cheesecake · Coffee.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="coffee-espresso" aria-labelledby="coffee-espresso-title" data-location="round-rock">
+        <div class="menu-section__heading">
+          <h2 id="coffee-espresso-title">Coffee &amp; Espresso</h2>
+          <p class="menu-section__location">Round Rock</p>
+        </div>
+        <p class="menu-section__note">Flavors: Vanilla · Salted Caramel · French Vanilla · Hazelnut · Pistachio · Lavender · Cinnamon · White Chocolate · Coconut · Peppermint · Praline · Amaretto · Rose · Strawberry · Raspberry · Passion Fruit. Additional flavors: +$0.99 each.</p>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Turkish Coffee</h3>
+              <span class="menu-item__price">$4.49</span>
+            </div>
+            <p class="menu-item__description">Rich, aromatic Turkish-style coffee, traditionally brewed for a bold, distinctive flavor.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Espresso</h3>
+              <span class="menu-item__price">Single $2.99 · Double $3.99</span>
+            </div>
+            <p class="menu-item__description">Rich, concentrated coffee with a full-bodied flavor.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Macchiato</h3>
+              <span class="menu-item__price">$4.99</span>
+            </div>
+            <p class="menu-item__description">Espresso finished with a small amount of milk foam.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Americano</h3>
+              <span class="menu-item__price">$4.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Espresso combined with water for a smooth, bold coffee.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Cappuccino</h3>
+              <span class="menu-item__price">$5.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Espresso with milk and airy foam, in traditional or cinnamon style.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Caffè Latte</h3>
+              <span class="menu-item__price">$5.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Rich espresso paired with smooth, creamy milk.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Spanish Latte</h3>
+              <span class="menu-item__price">$5.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Espresso, milk, and condensed milk for a smooth, extra-creamy finish.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>White Chocolate Mocha</h3>
+              <span class="menu-item__price">$6.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Espresso, creamy milk, and white chocolate for a smooth, indulgent mocha.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Dark Chocolate Mocha</h3>
+              <span class="menu-item__price">$6.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Espresso, creamy milk, and dark chocolate for a rich chocolate flavor.</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="tea-tea-lattes" aria-labelledby="tea-tea-lattes-title" data-location="round-rock">
+        <div class="menu-section__heading">
+          <h2 id="tea-tea-lattes-title">Tea &amp; Tea Lattes</h2>
+          <p class="menu-section__location">Round Rock</p>
+        </div>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Iraqi Tea</h3>
+              <span class="menu-item__price">Small $8.99 · Large $14.99</span>
+            </div>
+            <p class="menu-item__description">Iraqi-style black tea with cardamom.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Moroccan Tea</h3>
+              <span class="menu-item__price">Small $8.99 · Large $14.99</span>
+            </div>
+            <p class="menu-item__description">Moroccan-style green tea with mint.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Karak Tea</h3>
+              <span class="menu-item__price">Cup $4.99 · Small $9.99 · Large $15.99</span>
+            </div>
+            <p class="menu-item__description">Rich, creamy tea with milk and cardamom.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Matcha</h3>
+              <span class="menu-item__price">$6.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Earthy matcha green tea with coconut. Coconut · Lavender · Honey</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>London Fog</h3>
+              <span class="menu-item__price">$5.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Earl Grey tea with milk and vanilla. Vanilla · French Vanilla · Lavender · Honey</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Chai Latte</h3>
+              <span class="menu-item__price">$5.99</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Spiced tea blended with creamy milk. Chai Tea Spice · Vanilla · Cinnamon · Lavender · Pistachio · Salted Caramel</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Loose-Leaf Tea</h3>
+              <span class="menu-item__price">$6.49</span>
+            </div>
+            <p class="menu-item__description">Hot · Iced · 16 oz. Your choice of eight loose-leaf teas. Hibiscus · Texas Gold Cinnamon · Chamomile · Apple Crumble · English Breakfast · Jasmine Green · Earl Grey · Chamo-Nilla</p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="menu-section" id="refreshers-round-rock" aria-labelledby="refreshers-round-rock-title" data-location="round-rock">
+        <div class="menu-section__heading">
+          <h2 id="refreshers-round-rock-title">Refreshers</h2>
+          <p class="menu-section__location">Round Rock</p>
+        </div>
+        <ul class="menu-items menu-items--photos" role="list">
+          <li class="menu-item">
+            <a class="menu-item__photo" href="../assets/images/menu/smoothie.webp" aria-label="Enlarge photo of Lemon mint smoothie">
+              <img src="../assets/images/menu/smoothie.webp" width="469" height="704" alt="Lemon mint smoothie" loading="lazy" decoding="async" />
+              <svg aria-hidden="true"><use href="#menu-icon-expand"/></svg>
+            </a>
+            <div class="menu-item__lead">
+              <h3>Smoothie</h3>
+              <span class="menu-item__price">$8.99</span>
+            </div>
+            <p class="menu-item__description">A thick, blended fruit drink. 16 oz. Berry · Lemon Mint · Strawberry · Banana · Lemonade · Mango · Avocado (+$1.99)</p>
+          </li>
+        </ul>
+        <ul class="menu-items" role="list">
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Usta Special Smoothie</h3>
+              <span class="menu-item__price">$9.99</span>
+            </div>
+            <p class="menu-item__description">Our special mix of fresh fruit, blended until smooth for a bright, refreshing 16 oz smoothie.</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Milkshake</h3>
+              <span class="menu-item__price">$8.99</span>
+            </div>
+            <p class="menu-item__description">A thick, creamy shake. 16 oz. Vanilla · Chocolate · Cheesecake · Strawberry · Pistachio · Ferrero · Coconut · Oreo</p>
+          </li>
+          <li class="menu-item">
+            <div class="menu-item__lead">
+              <h3>Virgin Mojito</h3>
+              <span class="menu-item__price">$7.99</span>
+            </div>
+            <p class="menu-item__description">A refreshing, non-alcoholic mint-and-lime drink. 16 oz. Watermelon · Pomegranate · Strawberry · Berry · Lime · Peach · Piña Colada · Lime Margarita · Mango · Pineapple</p>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <section class="menu-order" id="order" aria-labelledby="order-title">
+      <div class="menu-wrap menu-order__inner">
+        <div>
+          <h2 id="order-title">Order Online</h2>
+          <p>Choose a location for current prices and availability.</p>
+        </div>
+        <div class="menu-order__actions">
+          <a href="https://www.ustakababgy.com/s/order?location=LVRP8E1CBBB6W" target="_top">Round Rock</a>
+          <a href="https://www.ustakababgy.com/s/order?location=Q1VFS96HMRRGY" target="_top">North Lamar</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <a class="menu-back-to-top" id="menu-back-to-top" href="#top" aria-label="Back to top" hidden>
+    <svg aria-hidden="true"><use href="#menu-icon-up"/></svg>
+  </a>
+
+  <dialog class="menu-photo-dialog" id="menu-photo-dialog" aria-labelledby="menu-photo-title">
+    <form method="dialog" class="menu-photo-dialog__dismiss">
+      <button type="submit" aria-label="Close photo" autofocus>
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path class="menu-photo-dialog__close-outline" d="m6 6 12 12M18 6 6 18"/>
+          <path d="m6 6 12 12M18 6 6 18"/>
+        </svg>
+      </button>
+    </form>
+    <img id="menu-photo-image" src="../assets/images/menu/lentil-soup.webp" alt="" loading="lazy" />
+    <div class="menu-photo-dialog__details">
+      <h2 id="menu-photo-title"></h2>
+      <p class="menu-item__description" id="menu-photo-description"></p>
+      <p class="menu-item__price" id="menu-photo-price"></p>
+    </div>
+  </dialog>
+</body>
+</html>

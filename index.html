@@ -17,7 +17,7 @@
     html { background: #090909; }
     @media (scripting: enabled) { body { visibility: hidden; } }
   </style>
-  <link rel="stylesheet" href="assets/css/site.css?v=2" onerror="document.getElementById('initial-paint').remove()" />
+  <link rel="stylesheet" href="assets/css/site.css?v=3" onerror="document.getElementById('initial-paint').remove()" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -101,12 +101,12 @@
     <header class="site-header" id="siteHeader">
       <div class="header-inner">
         <a class="brand" href="#home" aria-label="Usta Kababgy home">
-          <img class="brand__logo" src="assets/images/usta-kababgy-logo.webp" width="854" height="118" alt="Usta Kababgy" />
+          <img class="brand__logo" src="assets/images/usta-kababgy-wordmark.webp" width="960" height="171" alt="Usta Kababgy" />
           <span class="brand__sub">Mediterranean Grill</span>
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation">
-          <button type="button" aria-haspopup="dialog" data-open-order="menu">Full Menu</button>
+          <a href="menu/" target="_top">Photo Menu</a>
           <a href="#story">Our Story</a>
           <a href="#locations">Locations</a>
           <button type="button" aria-haspopup="dialog" data-open-order="catering">Catering</button>
@@ -356,11 +356,11 @@
       <div class="container">
         <div class="footer-grid">
           <div class="footer-brand">
-            <a class="brand" href="#home" aria-label="Back to top"><img class="brand__logo" src="assets/images/usta-kababgy-logo.webp" width="854" height="118" alt="Usta Kababgy" loading="lazy" decoding="async" /><span class="brand__sub">Mediterranean Grill</span></a>
+            <a class="brand" href="#home" aria-label="Back to top"><img class="brand__logo" src="assets/images/usta-kababgy-wordmark.webp" width="960" height="171" alt="Usta Kababgy" loading="lazy" decoding="async" /><span class="brand__sub">Mediterranean Grill</span></a>
             <p>Authentic halal Mediterranean food, grilled over charcoal and served with warmth in Round Rock and Austin.</p>
           </div>
           <nav class="footer-nav" aria-label="Footer navigation">
-            <div class="footer-column"><h3>Explore</h3><a href="#favorites">Menu highlights</a><a href="#story">Our story</a><a href="#locations">Locations</a></div>
+            <div class="footer-column"><h3>Explore</h3><a href="menu/" target="_top">Photo menu</a><a href="#favorites">Menu highlights</a><a href="#story">Our story</a><a href="#locations">Locations</a></div>
             <div class="footer-column"><h3>Order</h3><button type="button" aria-haspopup="dialog" data-open-order>Order online</button><button type="button" aria-haspopup="dialog" data-open-order="menu">Full menu</button><button type="button" aria-haspopup="dialog" data-open-order="catering">Catering</button></div>
             <div class="footer-column"><h3>Follow</h3><a href="https://www.instagram.com/ustakababgy/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/ustakababgy/" target="_blank" rel="noopener">Facebook</a></div>
           </nav>
@@ -410,7 +410,7 @@
         <button class="sheet__close" type="button" aria-label="Close" data-close-sheet><svg aria-hidden="true"><use href="#icon-close" /></svg></button>
       </div>
       <nav class="mobile-nav-list" aria-label="Mobile navigation">
-        <button type="button" aria-haspopup="dialog" data-open-order="menu">Full Menu <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
+        <a href="menu/" target="_top" data-nav-link>Photo Menu <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
         <a href="#story" data-nav-link>Our Story <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
         <a href="#locations" data-nav-link>Locations <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
         <button type="button" aria-haspopup="dialog" data-open-order="catering">Catering <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
