@@ -312,10 +312,7 @@
       display: block;
       width: clamp(190px, 52vw, 235px);
       height: auto;
-      padding: 5px 8px;
-      border-radius: 6px;
-      background: var(--cream);
-      box-shadow: 0 7px 18px rgba(0,0,0,.45);
+      filter: drop-shadow(0 0 1px rgb(248 241 229 / 85%));
     }
 
     .brand__sub {
@@ -1170,7 +1167,8 @@
     }
 
     .footer-grid { display: grid; gap: 44px; }
-    .footer-brand .brand__logo { width: min(290px, 100%); }
+    .footer-brand .brand { width: min(290px, 100%); }
+    .footer-brand .brand__logo { width: 100%; }
     .footer-brand p { max-width: 410px; margin: 18px 0 0; color: rgba(248,241,229,.55); font-size: .9rem; }
 
     .footer-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
