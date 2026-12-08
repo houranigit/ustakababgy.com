@@ -191,12 +191,20 @@
     if (window.top !== window) {
       const squareOrigin = "https://www.ustakababgy.com";
       const sections = ["#home", "#favorites", "#story", "#locations"];
+      const readyMessage = { type: "usta-home-ready" };
+      let readyRetries = 0;
+
+      // The embedded page can load before Square installs its message listener.
+      const readyTimer = window.setInterval(() => {
+        window.top.postMessage(readyMessage, squareOrigin);
+        if (++readyRetries === 8) window.clearInterval(readyTimer);
+      }, 750);
 
       window.addEventListener("message", ({ origin, source, data }) => {
         if (origin !== squareOrigin || source !== window.top || data?.type !== "usta-home-section") return;
-        if (sections.includes(data.hash) && data.hash !== window.location.hash) {
-          window.location.replace(data.hash);
-        }
+        if (!sections.includes(data.hash)) return;
+        window.clearInterval(readyTimer);
+        if (data.hash !== window.location.hash) window.location.replace(data.hash);
       });
 
       window.addEventListener("hashchange", () => {
@@ -204,7 +212,7 @@
         if (sections.includes(hash)) window.top.postMessage({ type: "usta-home-section", hash }, squareOrigin);
       });
 
-      window.top.postMessage({ type: "usta-home-ready" }, squareOrigin);
+      window.top.postMessage(readyMessage, squareOrigin);
     }
 
     // Desktop-only magnetic buttons.
