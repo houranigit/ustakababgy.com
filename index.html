@@ -17,10 +17,10 @@
     html { background: #090909; }
     @media (scripting: enabled) { body { visibility: hidden; } }
   </style>
-  <link rel="stylesheet" href="assets/css/site.css?v=4" onerror="document.getElementById('initial-paint').remove()" />
+  <link rel="stylesheet" href="assets/css/site.css?v=20" onerror="document.getElementById('initial-paint').remove()" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,600..700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 
   <script type="application/ld+json">
   {
@@ -79,7 +79,7 @@
   </script>
 
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main-content">Skip to content</a>
 
   <svg width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute;overflow:hidden">
@@ -91,7 +91,6 @@
     <symbol id="icon-star" viewBox="0 0 24 24"><path d="m12 3 2.7 5.5 6.1.9-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linejoin="round"/></symbol>
     <symbol id="icon-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6L5 8Z" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 9V6a3 3 0 0 1 6 0v3" fill="none" stroke="currentColor" stroke-width="1.7"/></symbol>
     <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
-    <symbol id="icon-swipe" viewBox="0 0 24 24"><path d="M5 12h14M8 9l-3 3 3 3M16 9l3 3-3 3" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
   </svg>
 
   <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress__bar"></div></div>
@@ -127,40 +126,24 @@
         <div class="hero-media" aria-hidden="true">
           <div class="hero-media__image"></div>
         </div>
-        <div class="smoke" aria-hidden="true"></div>
-        <div class="embers" aria-hidden="true">
-          <i class="ember-dot" style="left:12%;--d:5.4s;--delay:-1.2s;--x:18px"></i>
-          <i class="ember-dot" style="left:26%;--d:4.8s;--delay:-3.1s;--x:-10px"></i>
-          <i class="ember-dot" style="left:43%;--d:6.2s;--delay:-2.3s;--x:24px"></i>
-          <i class="ember-dot" style="left:58%;--d:5.7s;--delay:-4.4s;--x:-17px"></i>
-          <i class="ember-dot" style="left:72%;--d:4.5s;--delay:-.8s;--x:13px"></i>
-          <i class="ember-dot" style="left:86%;--d:6.5s;--delay:-3.8s;--x:-22px"></i>
-        </div>
-
         <div class="hero-content">
           <div class="hero-copy">
-            <p class="eyebrow">Authentic flavor. Real charcoal.</p>
+            <p class="eyebrow">Halal Mediterranean Grill</p>
             <h1 class="hero-title" id="heroTitle">
               <span class="hero-title__line"><span>Charcoal Grilled.</span></span>
               <span class="hero-title__line"><span>Full of Soul.</span></span>
             </h1>
-            <p class="hero-intro">Authentic halal Mediterranean flavors, prepared fresh for Austin and Round Rock.</p>
+            <p class="hero-intro">Charcoal-grilled kebabs, warm house-made bread, and platters to share in Austin and Round Rock.</p>
 
             <div class="hero-actions">
               <button class="btn btn--primary magnetic" type="button" aria-haspopup="dialog" data-open-order>
                 Order Online
                 <svg aria-hidden="true"><use href="#icon-arrow" /></svg>
               </button>
-              <button class="btn btn--ghost magnetic" type="button" aria-haspopup="dialog" data-open-order="menu">
-                View Full Menu
+              <a class="btn btn--ghost magnetic" href="https://www.ustakababgy.com/s/order#IAJUNPSZWPATSL645W27CNSG" target="_top">
+                View Catering
                 <svg aria-hidden="true"><use href="#icon-arrow" /></svg>
-              </button>
-            </div>
-
-            <div class="hero-badges" aria-label="Restaurant highlights">
-              <div class="hero-badge"><svg aria-hidden="true"><use href="#icon-fire" /></svg><span>Charcoal<br />Grilled</span></div>
-              <div class="hero-badge"><svg aria-hidden="true"><use href="#icon-star" /></svg><span>100%<br />Halal</span></div>
-              <div class="hero-badge"><svg aria-hidden="true"><use href="#icon-pin" /></svg><span>Two<br />Locations</span></div>
+              </a>
             </div>
 
             <a class="hero-location-jump" href="#locations">
@@ -179,75 +162,45 @@
         </a>
       </section>
 
-      <div class="marquee" aria-label="Menu highlights">
-        <div class="marquee__track">
-          <div class="marquee__group"><span>Kabab</span><i>✦</i><span>Tikka</span><i>✦</i><span>Fresh Bread</span><i>✦</i><span>Hummus</span><i>✦</i><span>Charcoal</span><i>✦</i><span>Family Plates</span><i>✦</i></div>
-          <div class="marquee__group" aria-hidden="true"><span>Kabab</span><i>✦</i><span>Tikka</span><i>✦</i><span>Fresh Bread</span><i>✦</i><span>Hummus</span><i>✦</i><span>Charcoal</span><i>✦</i><span>Family Plates</span><i>✦</i></div>
-        </div>
-      </div>
-
       <section class="favorites" id="favorites" aria-labelledby="favoritesTitle">
         <div class="container">
-          <header class="favorites-header" data-reveal>
-            <p class="eyebrow">Our specialties</p>
-            <h2 class="section-title" id="favoritesTitle">The Fire Favorites</h2>
+          <header class="favorites-header">
+            <h2 class="section-title" id="favoritesTitle">From Our Kitchen</h2>
           </header>
 
-          <div class="dish-scroller" aria-label="Featured dishes">
-            <article class="dish-card" data-reveal style="--delay:80ms">
-              <span class="dish-card__number">01</span>
-              <div class="dish-card__media">
-                <!-- EDIT IMAGE: replace with a real Usta chicken tikka photo. -->
-                <img src="assets/images/chicken-tikka.webp" width="1000" height="850" alt="Mixed charcoal-grilled meat skewers" loading="lazy" decoding="async" />
-              </div>
-              <div class="dish-card__body">
-                <div><h3>Chicken Tikka</h3><p>Marinated chicken, kissed by charcoal and served with the sides that make the plate complete.</p></div>
-                <button class="text-link" type="button" aria-haspopup="dialog" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
-              </div>
-            </article>
-
-            <article class="dish-card" data-reveal style="--delay:160ms">
-              <span class="dish-card__number">02</span>
-              <div class="dish-card__media">
-                <!-- EDIT IMAGE: replace with a real Usta kofta/adana photo. -->
-                <img src="assets/images/kofta-kebab.webp" width="1000" height="850" alt="Kofta kebab with bread, hummus and grilled vegetables" loading="lazy" decoding="async" />
-              </div>
-              <div class="dish-card__body">
-                <div><h3>Kofta Kabab</h3><p>Boldly seasoned ground meat, grilled over real charcoal for a deep, smoky finish.</p></div>
-                <button class="text-link" type="button" aria-haspopup="dialog" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
-              </div>
-            </article>
-
-            <article class="dish-card" data-reveal style="--delay:240ms">
-              <span class="dish-card__number">03</span>
-              <div class="dish-card__media">
-                <!-- EDIT IMAGE: replace with a real Usta lamb or mixed grill photo. -->
-                <img src="assets/images/lamb-chops.webp" width="1000" height="850" alt="Grilled lamb chops with bread and Mediterranean sides" loading="lazy" decoding="async" />
-              </div>
-              <div class="dish-card__body">
-                <div><h3>Mixed Grill</h3><p>A little bit of everything — made for the guest who refuses to choose only one favorite.</p></div>
-                <button class="text-link" type="button" aria-haspopup="dialog" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
-              </div>
-            </article>
-          </div>
-
-          <div class="scroller-hint" aria-hidden="true"><svg><use href="#icon-swipe" /></svg> Swipe to explore</div>
+          <ul class="category-cards" role="list">
+            <li>
+              <a class="category-card" href="https://www.ustakababgy.com/s/order#QB7B3O5CUAHDUOFSUUSBDXSG" target="_top">
+                <img src="assets/images/category-charcoal-grilled-plates.webp?v=3" width="984" height="1696" style="object-position: center 45%" alt="" loading="lazy" decoding="async" />
+                <span class="category-card__label">Charcoal-Grilled Plates <svg aria-hidden="true"><use href="#icon-arrow" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="category-card" href="https://www.ustakababgy.com/s/order#SCETGQWHB67S2TYYOZ22D5IA" target="_top">
+                <img src="assets/images/category-flatbreads.webp" width="960" height="1280" style="object-position: center 61%" alt="" loading="lazy" decoding="async" />
+                <span class="category-card__label">Flatbreads &amp; Pita <svg aria-hidden="true"><use href="#icon-arrow" /></svg></span>
+              </a>
+            </li>
+            <li>
+              <a class="category-card" href="https://www.ustakababgy.com/s/order#YTY3ZDJ6KO7A3SZ7EG5XLTYF" target="_top">
+                <img src="assets/images/category-hummus-falafel.webp" width="960" height="1280" alt="" loading="lazy" decoding="async" />
+                <span class="category-card__label">Hummus &amp; Falafel <svg aria-hidden="true"><use href="#icon-arrow" /></svg></span>
+              </a>
+            </li>
+          </ul>
         </div>
       </section>
 
-      <section class="shared" aria-labelledby="sharedTitle">
-        <div class="shared__media" aria-hidden="true">
-          <!-- EDIT IMAGE: replace with your real family platter / table photo. -->
-          <img src="assets/images/family-platter.webp" width="1600" height="1050" alt="" loading="lazy" decoding="async" />
-        </div>
-        <div class="container shared__content">
-          <div class="shared__copy" data-reveal="right">
-            <p class="eyebrow">Perfect for groups</p>
-            <h2 class="section-title" id="sharedTitle">Better <span style="color:var(--red)">When Shared.</span></h2>
-            <p class="section-copy">Big platters, warm bread, bold sides, and enough charcoal-grilled flavor to bring the whole table together.</p>
-            <div class="shared__actions">
-              <button class="btn btn--primary magnetic" type="button" aria-haspopup="dialog" data-open-order>Order for the table <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
-              <button class="btn btn--ghost magnetic" type="button" aria-haspopup="dialog" data-open-order="catering">View catering <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
+      <section class="cafe" id="cafe" aria-labelledby="cafeTitle">
+        <div class="container cafe__content">
+          <img class="cafe__photo" src="assets/images/cafe-crepe-and-latte.webp" width="1536" height="1024" alt="Chocolate crêpe and a latte on the café patio table" loading="lazy" decoding="async" />
+          <div class="cafe__copy">
+            <h2 class="section-title" id="cafeTitle">Café</h2>
+            <p class="cafe__location"><svg aria-hidden="true"><use href="#icon-pin" /></svg> Round Rock</p>
+            <p class="section-copy">Join us for a Mediterranean meal, then stay for a latte, a crêpe, or a slice of homemade cake.</p>
+            <!-- Reveal the button when the café menu is ready in Square. -->
+            <div class="cafe__actions" hidden>
+              <a class="btn btn--primary" href="https://www.ustakababgy.com/s/order?location=LVRP8E1CBBB6W" target="_top">View Café Menu <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
             </div>
           </div>
         </div>
@@ -256,18 +209,17 @@
       <section class="story" id="story" aria-labelledby="storyTitle">
         <div class="container story-grid">
           <div class="story-media image-reveal" data-reveal="left">
-            <!-- EDIT IMAGE: replace with an authentic kitchen / grill photo from Usta. -->
-            <img src="assets/images/chef-charcoal-grill.webp" width="1000" height="1350" alt="A chef working over a smoky charcoal grill" loading="lazy" decoding="async" />
-            <div class="story-stamp" aria-hidden="true">Fresh · Halal · Fire ·</div>
+            <img src="assets/images/story-charcoal-video-poster.webp" width="540" height="960" alt="Skewers cooking over smoky charcoal at Usta Kababgy" loading="lazy" decoding="async" />
+            <video class="story-media__video" data-src="assets/images/story-charcoal-video.mp4" aria-hidden="true" muted playsinline loop disablepictureinpicture disableremoteplayback preload="none" hidden></video>
           </div>
 
           <div class="story-copy" data-reveal="right">
             <p class="eyebrow">Our story</p>
-            <h2 class="section-title" id="storyTitle">Built Around <span style="color:var(--red)">The Fire.</span></h2>
-            <p class="section-copy">No shortcuts. Every skewer starts with fresh ingredients, bold Mediterranean spices, and the unmistakable flavor of real charcoal.</p>
+            <h2 class="section-title" id="storyTitle">Built Around <em class="section-title__accent">the fire.</em></h2>
+            <p class="section-copy">We season our kebabs with Mediterranean spices and grill them over charcoal. The smoke and char are part of what we bring to the table.</p>
 
             <div class="story-points">
-              <div class="story-point"><span class="story-point__icon"><svg aria-hidden="true"><use href="#icon-leaf" /></svg></span><span><strong>Freshly prepared</strong><small>Made with care, not pulled from a factory line.</small></span></div>
+              <div class="story-point"><span class="story-point__icon"><svg aria-hidden="true"><use href="#icon-leaf" /></svg></span><span><strong>Freshly prepared</strong><small>House-made bread, fresh salads, and dips for the table.</small></span></div>
               <div class="story-point"><span class="story-point__icon"><svg aria-hidden="true"><use href="#icon-star" /></svg></span><span><strong>100% halal</strong><small>Food the whole community can gather around.</small></span></div>
               <div class="story-point"><span class="story-point__icon"><svg aria-hidden="true"><use href="#icon-fire" /></svg></span><span><strong>Real charcoal</strong><small>The smoke and char are part of the recipe.</small></span></div>
             </div>
@@ -331,23 +283,23 @@
 
       <section class="local-love" aria-labelledby="loveTitle">
         <div class="container" data-reveal>
-          <div class="local-love__stars" aria-hidden="true">★★★★★</div>
-          <p class="eyebrow" style="justify-content:center">From Austin to Round Rock</p>
-          <h2 class="section-title" id="loveTitle">Come Hungry. <span style="color:var(--red)">Leave Happy.</span></h2>
-          <p>Fresh bread, smoky skewers, generous plates, and the kind of hospitality that keeps people coming back.</p>
+          <h2 class="section-title" id="loveTitle">Come Hungry. <em class="section-title__accent">Leave happy.</em></h2>
+          <p>Share a platter, pass the bread, and pull up a chair.</p>
         </div>
       </section>
 
       <section class="gallery" aria-label="Food and restaurant photo gallery">
         <div class="gallery-track">
-          <figure class="gallery-item"><img src="assets/images/mediterranean-table.webp" width="720" height="540" alt="A table of Mediterranean food" loading="lazy" decoding="async" /></figure>
-          <figure class="gallery-item"><img src="assets/images/round-rock-storefront.webp" width="1200" height="680" alt="Usta Kababgy Round Rock storefront" loading="lazy" decoding="async" /></figure>
-          <figure class="gallery-item"><img src="assets/images/kofta-platter.webp" width="720" height="540" alt="Kofta kebab platter" loading="lazy" decoding="async" /></figure>
-          <figure class="gallery-item"><img src="assets/images/grill-smoke.webp" width="720" height="540" alt="Charcoal smoke rising from the grill" loading="lazy" decoding="async" /></figure>
-          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/mediterranean-table.webp" width="720" height="540" alt="" loading="lazy" decoding="async" /></figure>
-          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/round-rock-storefront.webp" width="1200" height="680" alt="" loading="lazy" decoding="async" /></figure>
-          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/kofta-platter.webp" width="720" height="540" alt="" loading="lazy" decoding="async" /></figure>
-          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/grill-smoke.webp" width="720" height="540" alt="" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item"><img src="assets/images/gallery-phone-4258.webp" width="960" height="720" alt="Charcoal-grilled skewers with rice, hummus, and salad" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item"><img src="assets/images/gallery-phone-2.webp" width="960" height="720" alt="Flatbreads, hummus, and falafel spread across a patio table" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item"><img src="assets/images/gallery-phone-4214.webp" width="960" height="720" alt="Zaatar flatbread on a wooden serving board" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item"><img src="assets/images/gallery-phone-4215.webp" width="960" height="720" alt="Lahmbiajin pita on a wooden serving board" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item"><img src="assets/images/gallery-phone-3.webp" width="960" height="720" alt="A silver teapot and glasses of tea on a tray" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/gallery-phone-4258.webp" width="960" height="720" alt="" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/gallery-phone-2.webp" width="960" height="720" alt="" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/gallery-phone-4214.webp" width="960" height="720" alt="" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/gallery-phone-4215.webp" width="960" height="720" alt="" loading="lazy" decoding="async" /></figure>
+          <figure class="gallery-item" aria-hidden="true"><img src="assets/images/gallery-phone-3.webp" width="960" height="720" alt="" loading="lazy" decoding="async" /></figure>
         </div>
       </section>
     </main>
@@ -419,6 +371,6 @@
     </div>
   </div>
 
-  <script src="assets/js/site.js?v=4"></script>
+  <script src="assets/js/site.js?v=7"></script>
 </body>
 </html>

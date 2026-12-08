@@ -17,8 +17,8 @@
     const progressBar = document.querySelector(".scroll-progress__bar");
     const mobileOrderBar = document.getElementById("mobileOrderBar");
     const hero = document.querySelector(".hero");
-    const shared = document.querySelector(".shared");
     const storyMedia = document.querySelector(".story-media");
+    const storyVideo = storyMedia?.querySelector("video");
     const orderSheet = document.getElementById("orderSheet");
     const navSheet = document.getElementById("navSheet");
     const sheetBackground = document.querySelectorAll(".skip-link, .site-shell, .mobile-order-bar");
@@ -48,20 +48,6 @@
         if (y <= heroHeight + 100) {
           hero.style.setProperty("--hero-parallax", `${Math.min(90, y * 0.13)}px`);
           hero.style.setProperty("--hero-scale", `${1.08 + Math.min(0.035, y / 18000)}`);
-        }
-
-        if (shared) {
-          const rect = shared.getBoundingClientRect();
-          const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-          const clamped = Math.max(0, Math.min(1, progress));
-          shared.style.setProperty("--shared-parallax", `${-82 + clamped * 120}px`);
-        }
-
-        if (storyMedia) {
-          const rect = storyMedia.getBoundingClientRect();
-          const progress = (window.innerHeight - rect.top) / (window.innerHeight + rect.height);
-          const clamped = Math.max(0, Math.min(1, progress));
-          storyMedia.style.setProperty("--story-parallax", `${-58 + clamped * 90}px`);
         }
       }
 
@@ -103,6 +89,31 @@
       heroObserver.observe(hero);
     } else {
       mobileOrderBar.classList.add("is-visible");
+    }
+
+    if (storyVideo && !reducedMotion && "IntersectionObserver" in window) {
+      const poster = storyMedia.querySelector("img");
+
+      const storyVideoObserver = new IntersectionObserver(([entry]) => {
+        if (entry.intersectionRatio < .25) {
+          storyVideo.pause();
+          return;
+        }
+
+        if (storyVideo.hidden) {
+          storyVideo.poster = poster.src;
+          storyVideo.src = storyVideo.dataset.src;
+          storyVideo.hidden = false;
+        }
+        storyVideo.play().catch(() => {});
+      }, { threshold: .25 });
+
+      storyVideo.addEventListener("error", () => {
+        storyVideo.hidden = true;
+        storyVideoObserver.disconnect();
+      }, { once: true });
+
+      storyVideoObserver.observe(storyMedia);
     }
 
     function hideSheet(sheet) {
