@@ -78,3 +78,37 @@ html.usta-order-page body>iframe.CybotCookiebotHiddenIframe{display:none!importa
 Choose **End of body** for the Tracking Tools placement, save, and republish the Square site.
 
 The Square item list, pickup/location switcher, checkout, and cart remain native. Only Square's outer header and footer are hidden on `/s/order`.
+
+## Homepage section links
+
+The Square homepage embeds the GitHub Pages homepage across origins. Add this as a separate **head** entry in Square **Settings → Tracking Tools**, then publish. It lets direct links such as `https://www.ustakababgy.com/#locations` reach the matching section and keeps the public address in sync as visitors use the homepage navigation.
+
+```html
+<script>
+(() => {
+  const homepageOrigin = "https://houranigit.github.io";
+  const sections = ["#home", "#favorites", "#story", "#locations"];
+  let homepage;
+
+  function sendSection() {
+    const hash = window.location.hash || "#home";
+    if (window.location.pathname === "/" && homepage && sections.includes(hash)) {
+      homepage.postMessage({ type: "usta-home-section", hash }, homepageOrigin);
+    }
+  }
+
+  window.addEventListener("message", ({ origin, source, data }) => {
+    if (window.location.pathname !== "/" || origin !== homepageOrigin || source?.top !== window) return;
+
+    if (data?.type === "usta-home-ready") {
+      homepage = source;
+      if (window.location.hash) sendSection();
+    } else if (source === homepage && data?.type === "usta-home-section" && sections.includes(data.hash)) {
+      window.history.replaceState(window.history.state, "", data.hash);
+    }
+  });
+
+  window.addEventListener("hashchange", sendSection);
+})();
+</script>
+```

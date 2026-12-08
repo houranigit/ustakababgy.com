@@ -12,6 +12,12 @@
   <meta property="og:description" content="Two locations. One fire. Authentic halal Mediterranean food in Round Rock and Austin." />
   <meta property="og:type" content="website" />
 
+  <!-- Keep Square's iframe dark while the stylesheet loads. -->
+  <style id="initial-paint">
+    html { background: #090909; }
+    @media (scripting: enabled) { body { visibility: hidden; } }
+  </style>
+  <link rel="stylesheet" href="assets/css/site.css?v=2" onerror="document.getElementById('initial-paint').remove()" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -28,7 +34,7 @@
         "telephone": "+1-512-243-7099",
         "servesCuisine": ["Mediterranean", "Middle Eastern"],
         "priceRange": "$$",
-        "hasMenu": "https://www.ustakababgy.com/s/order",
+        "hasMenu": "https://www.ustakababgy.com/s/order?location=LVRP8E1CBBB6W",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "1400 E Old Settlers Blvd #110",
@@ -52,7 +58,7 @@
         "telephone": "+1-512-465-2720",
         "servesCuisine": ["Mediterranean", "Middle Eastern"],
         "priceRange": "$$",
-        "hasMenu": "https://www.ustakababgy.com/s/order",
+        "hasMenu": "https://www.ustakababgy.com/s/order?location=Q1VFS96HMRRGY",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "9310 N Lamar Blvd",
@@ -72,7 +78,6 @@
   }
   </script>
 
-  <link rel="stylesheet" href="assets/css/site.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -101,17 +106,17 @@
         </a>
 
         <nav class="desktop-nav" aria-label="Primary navigation">
-          <a href="#favorites">Menu</a>
+          <button type="button" aria-haspopup="dialog" data-open-order="menu">Full Menu</button>
           <a href="#story">Our Story</a>
           <a href="#locations">Locations</a>
-          <a href="https://www.ustakababgy.com/s/order" target="_blank" rel="noopener">Catering</a>
-          <button class="btn btn--primary magnetic" type="button" data-open-order>
+          <button type="button" aria-haspopup="dialog" data-open-order="catering">Catering</button>
+          <button class="btn btn--primary magnetic" type="button" aria-haspopup="dialog" data-open-order>
             Order Online
             <svg aria-hidden="true"><use href="#icon-bag" /></svg>
           </button>
         </nav>
 
-        <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="navSheet" data-open-nav>
+        <button class="menu-toggle" type="button" aria-label="Open menu" aria-haspopup="dialog" aria-controls="navSheet" aria-expanded="false" data-open-nav>
           <span class="menu-toggle__lines" aria-hidden="true"><span></span><span></span></span>
         </button>
       </div>
@@ -120,10 +125,7 @@
     <main id="main-content">
       <section class="hero" id="home" aria-labelledby="heroTitle">
         <div class="hero-media" aria-hidden="true">
-          <picture>
-            <source media="(max-width: 767px)" srcset="assets/images/hero-mobile.webp" />
-            <img src="assets/images/hero-desktop.webp" width="1800" height="1125" alt="" fetchpriority="high" />
-          </picture>
+          <div class="hero-media__image"></div>
         </div>
         <div class="smoke" aria-hidden="true"></div>
         <div class="embers" aria-hidden="true">
@@ -145,14 +147,14 @@
             <p class="hero-intro">Authentic halal Mediterranean flavors, prepared fresh for Austin and Round Rock.</p>
 
             <div class="hero-actions">
-              <button class="btn btn--primary magnetic" type="button" data-open-order>
+              <button class="btn btn--primary magnetic" type="button" aria-haspopup="dialog" data-open-order>
                 Order Online
                 <svg aria-hidden="true"><use href="#icon-arrow" /></svg>
               </button>
-              <a class="btn btn--ghost magnetic" href="#favorites">
-                Explore the Menu
+              <button class="btn btn--ghost magnetic" type="button" aria-haspopup="dialog" data-open-order="menu">
+                View Full Menu
                 <svg aria-hidden="true"><use href="#icon-arrow" /></svg>
-              </a>
+              </button>
             </div>
 
             <div class="hero-badges" aria-label="Restaurant highlights">
@@ -171,7 +173,7 @@
           </div>
         </div>
 
-        <a class="scroll-cue" href="#favorites" aria-label="Scroll to the menu section">
+        <a class="scroll-cue" href="#favorites" aria-label="Scroll to the menu highlights">
           <span class="scroll-cue__mouse" aria-hidden="true"></span>
           Scroll
         </a>
@@ -200,7 +202,7 @@
               </div>
               <div class="dish-card__body">
                 <div><h3>Chicken Tikka</h3><p>Marinated chicken, kissed by charcoal and served with the sides that make the plate complete.</p></div>
-                <button class="text-link" type="button" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
+                <button class="text-link" type="button" aria-haspopup="dialog" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
               </div>
             </article>
 
@@ -212,7 +214,7 @@
               </div>
               <div class="dish-card__body">
                 <div><h3>Kofta Kabab</h3><p>Boldly seasoned ground meat, grilled over real charcoal for a deep, smoky finish.</p></div>
-                <button class="text-link" type="button" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
+                <button class="text-link" type="button" aria-haspopup="dialog" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
               </div>
             </article>
 
@@ -224,7 +226,7 @@
               </div>
               <div class="dish-card__body">
                 <div><h3>Mixed Grill</h3><p>A little bit of everything — made for the guest who refuses to choose only one favorite.</p></div>
-                <button class="text-link" type="button" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
+                <button class="text-link" type="button" aria-haspopup="dialog" data-open-order>Order this <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
               </div>
             </article>
           </div>
@@ -244,8 +246,8 @@
             <h2 class="section-title" id="sharedTitle">Better <span style="color:var(--red)">When Shared.</span></h2>
             <p class="section-copy">Big platters, warm bread, bold sides, and enough charcoal-grilled flavor to bring the whole table together.</p>
             <div class="shared__actions">
-              <button class="btn btn--primary magnetic" type="button" data-open-order>Order for the table <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
-              <a class="btn btn--ghost magnetic" href="https://www.ustakababgy.com/s/order" target="_blank" rel="noopener">View catering <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+              <button class="btn btn--primary magnetic" type="button" aria-haspopup="dialog" data-open-order>Order for the table <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
+              <button class="btn btn--ghost magnetic" type="button" aria-haspopup="dialog" data-open-order="catering">View catering <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
             </div>
           </div>
         </div>
@@ -292,7 +294,7 @@
                 <h3>Round Rock</h3>
                 <address>1400 E Old Settlers Blvd #110<br />Round Rock, TX 78665</address>
                 <div class="location-meta">
-                  <div class="location-meta__item"><small>Hours</small><strong>11 AM – 10 PM</strong></div>
+                  <div class="location-meta__item"><small>Restaurant hours</small><strong>11 AM – 10 PM</strong></div>
                   <div class="location-meta__item"><small>Phone</small><strong>(512) 243-7099</strong></div>
                 </div>
                 <div class="location-actions">
@@ -313,7 +315,7 @@
                 <h3>North Lamar</h3>
                 <address>9310 N Lamar Blvd<br />Austin, TX 78753</address>
                 <div class="location-meta">
-                  <div class="location-meta__item"><small>Hours</small><strong>11 AM – 10 PM</strong></div>
+                  <div class="location-meta__item"><small>Restaurant hours</small><strong>11 AM – 10 PM</strong></div>
                   <div class="location-meta__item"><small>Phone</small><strong>(512) 465-2720</strong></div>
                 </div>
                 <div class="location-actions">
@@ -359,7 +361,7 @@
           </div>
           <nav class="footer-nav" aria-label="Footer navigation">
             <div class="footer-column"><h3>Explore</h3><a href="#favorites">Menu highlights</a><a href="#story">Our story</a><a href="#locations">Locations</a></div>
-            <div class="footer-column"><h3>Order</h3><button type="button" data-open-order>Order online</button><a href="https://www.ustakababgy.com/s/order" target="_blank" rel="noopener">Catering</a><a href="https://www.ustakababgy.com/s/order" target="_blank" rel="noopener">Full menu</a></div>
+            <div class="footer-column"><h3>Order</h3><button type="button" aria-haspopup="dialog" data-open-order>Order online</button><button type="button" aria-haspopup="dialog" data-open-order="menu">Full menu</button><button type="button" aria-haspopup="dialog" data-open-order="catering">Catering</button></div>
             <div class="footer-column"><h3>Follow</h3><a href="https://www.instagram.com/ustakababgy/" target="_blank" rel="noopener">Instagram</a><a href="https://www.facebook.com/ustakababgy/" target="_blank" rel="noopener">Facebook</a></div>
           </nav>
         </div>
@@ -369,17 +371,17 @@
   </div>
 
   <div class="mobile-order-bar" id="mobileOrderBar" aria-label="Quick ordering">
-    <button class="mobile-order-bar__main" type="button" data-open-order><svg aria-hidden="true"><use href="#icon-bag" /></svg> Order Online</button>
+    <button class="mobile-order-bar__main" type="button" aria-haspopup="dialog" data-open-order><svg aria-hidden="true"><use href="#icon-bag" /></svg> Order Online</button>
     <a class="mobile-order-bar__locations" href="#locations" aria-label="View locations"><svg aria-hidden="true"><use href="#icon-pin" /></svg></a>
   </div>
 
   <!-- Order location chooser -->
-  <div class="sheet" id="orderSheet" role="dialog" aria-modal="true" aria-labelledby="orderSheetTitle" aria-hidden="true">
-    <button class="sheet__backdrop" type="button" aria-label="Close location chooser" data-close-sheet></button>
+  <div class="sheet" id="orderSheet" role="dialog" aria-modal="true" aria-labelledby="orderSheetTitle" aria-describedby="orderSheetDescription" aria-hidden="true" inert>
+    <div class="sheet__backdrop" aria-hidden="true" data-close-sheet></div>
     <div class="sheet__panel" tabindex="-1">
       <div class="sheet__handle" aria-hidden="true"></div>
       <div class="sheet__head">
-        <div><h2 id="orderSheetTitle">Choose Your Location</h2><p>Pick the restaurant you want to order from.</p></div>
+        <div><h2 id="orderSheetTitle">Choose Your Location</h2><p id="orderSheetDescription">Pick the restaurant you want to order from.</p></div>
         <button class="sheet__close" type="button" aria-label="Close" data-close-sheet><svg aria-hidden="true"><use href="#icon-close" /></svg></button>
       </div>
       <div class="sheet-locations">
@@ -394,13 +396,13 @@
           <svg aria-hidden="true"><use href="#icon-arrow" /></svg>
         </button>
       </div>
-      <p class="sheet-note">You’ll continue to the ordering page for the location you selected.</p>
+      <p class="sheet-note">Square opens in a new tab.</p>
     </div>
   </div>
 
   <!-- Mobile navigation -->
-  <div class="sheet" id="navSheet" role="dialog" aria-modal="true" aria-labelledby="navSheetTitle" aria-hidden="true">
-    <button class="sheet__backdrop" type="button" aria-label="Close menu" data-close-sheet></button>
+  <div class="sheet" id="navSheet" role="dialog" aria-modal="true" aria-labelledby="navSheetTitle" aria-hidden="true" inert>
+    <div class="sheet__backdrop" aria-hidden="true" data-close-sheet></div>
     <div class="sheet__panel" tabindex="-1">
       <div class="sheet__handle" aria-hidden="true"></div>
       <div class="sheet__head">
@@ -408,14 +410,15 @@
         <button class="sheet__close" type="button" aria-label="Close" data-close-sheet><svg aria-hidden="true"><use href="#icon-close" /></svg></button>
       </div>
       <nav class="mobile-nav-list" aria-label="Mobile navigation">
-        <a href="#favorites" data-nav-link>Menu <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
+        <button type="button" aria-haspopup="dialog" data-open-order="menu">Full Menu <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
         <a href="#story" data-nav-link>Our Story <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
         <a href="#locations" data-nav-link>Locations <svg aria-hidden="true"><use href="#icon-arrow" /></svg></a>
-        <button type="button" data-open-order>Order Online <svg aria-hidden="true"><use href="#icon-bag" /></svg></button>
+        <button type="button" aria-haspopup="dialog" data-open-order="catering">Catering <svg aria-hidden="true"><use href="#icon-arrow" /></svg></button>
+        <button type="button" aria-haspopup="dialog" data-open-order>Order Online <svg aria-hidden="true"><use href="#icon-bag" /></svg></button>
       </nav>
     </div>
   </div>
 
-  <script src="assets/js/site.js"></script>
+  <script src="assets/js/site.js?v=2"></script>
 </body>
 </html>

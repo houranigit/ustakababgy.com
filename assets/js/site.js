@@ -6,19 +6,32 @@
       orderUrls: {
         roundRock: "https://www.ustakababgy.com/s/order?location=LVRP8E1CBBB6W",
         austin: "https://www.ustakababgy.com/s/order?location=Q1VFS96HMRRGY"
-      }
+      },
+      cateringCategory: "IAJUNPSZWPATSL645W27CNSG"
     };
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
     const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
     const header = document.getElementById("siteHeader");
+    const menuToggle = header.querySelector("[data-open-nav]");
     const progressBar = document.querySelector(".scroll-progress__bar");
     const mobileOrderBar = document.getElementById("mobileOrderBar");
     const hero = document.querySelector(".hero");
     const shared = document.querySelector(".shared");
     const storyMedia = document.querySelector(".story-media");
+    const orderSheet = document.getElementById("orderSheet");
+    const navSheet = document.getElementById("navSheet");
+    const sheetBackground = document.querySelectorAll(".skip-link, .site-shell, .mobile-order-bar");
+    const orderSheetTitle = document.getElementById("orderSheetTitle");
+    const orderSheetDescription = document.getElementById("orderSheetDescription");
+    const orderSheetCopy = {
+      order: ["Choose Your Location", "Pick the restaurant you want to order from."],
+      menu: ["View the Full Menu", "Choose a location to see its menu and prices."],
+      catering: ["View Catering", "Choose a location to see its catering menu."]
+    };
     let activeSheet = null;
-    let lastFocusedElement = null;
+    let sheetTrigger = null;
+    let orderMode = "order";
     let ticking = false;
 
     document.getElementById("currentYear").textContent = new Date().getFullYear();
@@ -92,55 +105,107 @@
       mobileOrderBar.classList.add("is-visible");
     }
 
-    function openSheet(sheet) {
-      if (!sheet) return;
-      if (activeSheet && activeSheet !== sheet) closeSheet(activeSheet, false);
-      lastFocusedElement = document.activeElement;
+    function hideSheet(sheet) {
+      sheet.inert = true;
+      sheet.classList.remove("is-open");
+      sheet.setAttribute("aria-hidden", "true");
+    }
+
+    function openSheet(sheet, trigger) {
+      const previousSheet = activeSheet;
+      if (!previousSheet) sheetTrigger = trigger;
       activeSheet = sheet;
+      sheet.inert = false;
       sheet.classList.add("is-open");
       sheet.setAttribute("aria-hidden", "false");
       document.body.classList.add("is-locked");
-      window.setTimeout(() => sheet.querySelector(".sheet__panel")?.focus(), 80);
+      sheet.querySelector(".sheet__panel").focus({ preventScroll: true });
+      if (previousSheet && previousSheet !== sheet) hideSheet(previousSheet);
+      sheetBackground.forEach(element => { element.inert = true; });
+      menuToggle.setAttribute("aria-expanded", String(sheet === navSheet));
     }
 
-    function closeSheet(sheet = activeSheet, restoreFocus = true) {
-      if (!sheet) return;
-      sheet.classList.remove("is-open");
-      sheet.setAttribute("aria-hidden", "true");
+    function closeSheet() {
+      if (!activeSheet) return;
       document.body.classList.remove("is-locked");
+      sheetBackground.forEach(element => { element.inert = false; });
+      menuToggle.setAttribute("aria-expanded", "false");
+      sheetTrigger?.focus({ preventScroll: true });
+      hideSheet(activeSheet);
       activeSheet = null;
-      if (restoreFocus && lastFocusedElement instanceof HTMLElement) lastFocusedElement.focus({ preventScroll: true });
+      sheetTrigger = null;
     }
 
     document.querySelectorAll("[data-open-order]").forEach(button => {
-      button.addEventListener("click", () => openSheet(document.getElementById("orderSheet")));
+      button.addEventListener("click", () => {
+        orderMode = button.dataset.openOrder || "order";
+        const [title, description] = orderSheetCopy[orderMode];
+        orderSheetTitle.textContent = title;
+        orderSheetDescription.textContent = description;
+        openSheet(orderSheet, button);
+      });
     });
 
-    document.querySelector("[data-open-nav]")?.addEventListener("click", () => openSheet(document.getElementById("navSheet")));
-    document.querySelectorAll("[data-close-sheet]").forEach(button => button.addEventListener("click", () => closeSheet(button.closest(".sheet"))));
-    document.querySelectorAll("[data-nav-link]").forEach(link => link.addEventListener("click", () => closeSheet(link.closest(".sheet"), false)));
+    menuToggle.addEventListener("click", () => openSheet(navSheet, menuToggle));
+    document.querySelectorAll("[data-close-sheet], [data-nav-link]").forEach(element => {
+      element.addEventListener("click", closeSheet);
+    });
 
     document.querySelectorAll("[data-order-location]").forEach(button => {
       button.addEventListener("click", () => {
-        const location = button.dataset.orderLocation;
-        const url = SITE_CONFIG.orderUrls[location];
-        if (!url) return;
+        const orderUrl = SITE_CONFIG.orderUrls[button.dataset.orderLocation];
+        if (!orderUrl) return;
+        const url = new URL(orderUrl);
+        if (activeSheet === orderSheet && orderMode === "catering") {
+          url.hash = SITE_CONFIG.cateringCategory;
+        }
         window.open(url, "_blank", "noopener,noreferrer");
-        closeSheet(activeSheet, false);
+        closeSheet();
       });
     });
 
     document.addEventListener("keydown", event => {
-      if (event.key === "Escape" && activeSheet) closeSheet();
-      if (event.key === "Tab" && activeSheet) {
-        const focusable = [...activeSheet.querySelectorAll('a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])')];
-        if (!focusable.length) return;
+      if (!activeSheet) return;
+      if (event.key === "Escape") {
+        event.preventDefault();
+        closeSheet();
+      }
+      if (event.key === "Tab") {
+        const panel = activeSheet.querySelector(".sheet__panel");
+        const focusable = panel.querySelectorAll("a[href], button:not([disabled])");
         const first = focusable[0];
         const last = focusable[focusable.length - 1];
-        if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
-        if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+        const focused = document.activeElement;
+        if (event.shiftKey && (focused === first || focused === panel)) {
+          event.preventDefault();
+          last.focus();
+        }
+        if (!event.shiftKey && focused === last) {
+          event.preventDefault();
+          first.focus();
+        }
       }
     });
+
+    // Square hosts this homepage inside a cross-origin iframe.
+    if (window.top !== window) {
+      const squareOrigin = "https://www.ustakababgy.com";
+      const sections = ["#home", "#favorites", "#story", "#locations"];
+
+      window.addEventListener("message", ({ origin, source, data }) => {
+        if (origin !== squareOrigin || source !== window.top || data?.type !== "usta-home-section") return;
+        if (sections.includes(data.hash) && data.hash !== window.location.hash) {
+          window.location.replace(data.hash);
+        }
+      });
+
+      window.addEventListener("hashchange", () => {
+        const hash = window.location.hash;
+        if (sections.includes(hash)) window.top.postMessage({ type: "usta-home-section", hash }, squareOrigin);
+      });
+
+      window.top.postMessage({ type: "usta-home-ready" }, squareOrigin);
+    }
 
     // Desktop-only magnetic buttons.
     if (finePointer && !reducedMotion) {
