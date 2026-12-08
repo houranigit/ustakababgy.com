@@ -204,7 +204,20 @@
         if (origin !== squareOrigin || source !== window.top || data?.type !== "usta-home-section") return;
         if (!sections.includes(data.hash)) return;
         window.clearInterval(readyTimer);
-        if (data.hash !== window.location.hash) window.location.replace(data.hash);
+        if (data.hash === window.location.hash) return;
+        const section = document.getElementById(data.hash.slice(1));
+        if (!section) return;
+        window.history.replaceState(window.history.state, "", data.hash);
+
+        const scrollToSection = () => {
+          if (window.location.hash !== data.hash) return;
+          const scrollPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop) || 0;
+          const top = window.scrollY + section.getBoundingClientRect().top - scrollPadding;
+          window.scrollTo({ top, behavior: "instant" });
+        };
+
+        if (document.readyState === "complete") scrollToSection();
+        else window.addEventListener("load", scrollToSection, { once: true });
       });
 
       window.addEventListener("hashchange", () => {
