@@ -4,6 +4,10 @@
   background: #fff;
 }
 
+.menu-document:has(.menu-item:target) {
+  scroll-behavior: auto;
+}
+
 .menu-page {
   --menu-ink: #1e1a19;
   --menu-muted: #5e5654;
